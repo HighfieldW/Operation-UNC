@@ -1,25 +1,67 @@
 {
- "updated": "2026-11-28T09:56:36+00:00",
+ "updated": "2026-11-28T18:03:57+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
-   "emails": 2,
-   "posts": 1,
+   "emails": 4,
+   "posts": 11,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 1
  },
- "cursor": 69,
+ "cursor": 75,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/AlgerianStartups/comments/1y7ncey/",
+   "platform": "Reddit",
+   "title": "Any startups looking for a video editor /Motion designer",
+   "community": "r/AlgerianStartups",
+   "group": "F5Bot",
+   "posted": "2026-11-28T16:30:13+00:00",
+   "snippet": "",
+   "found": "2026-11-28T18:03:57+00:00",
+   "matched": "looking for a video editor",
+   "author": "Any_Signature5801",
+   "also": [
+    {
+     "community": "r/Algeriawork",
+     "link": "https://www.reddit.com/r/Algeriawork/comments/1y7ncnn/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/hiringpakistan/comments/1y7jakv/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor?",
+   "community": "r/hiringpakistan",
+   "group": "F5Bot",
+   "posted": "2026-11-28T12:48:42+00:00",
+   "snippet": "",
+   "found": "2026-11-28T18:03:57+00:00",
+   "matched": "looking for a video editor",
+   "author": "VanillaEvery3029"
+  },
+  {
+   "link": "https://www.reddit.com/r/videoeditingindia/comments/1y7he5i/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor for a personal documentary project.",
+   "community": "r/videoeditingindia",
+   "group": "F5Bot",
+   "posted": "2026-11-28T10:46:11+00:00",
+   "snippet": "",
+   "found": "2026-11-28T18:03:57+00:00",
+   "matched": "looking for a video editor",
+   "author": "Mamashakooni"
+  },
   {
    "link": "https://www.reddit.com/r/videoeditors_hiring/comments/1y7eyzw/",
    "platform": "Reddit",
@@ -6867,48 +6909,6 @@
    "found": "2026-10-21T09:13:07+00:00",
    "matched": "looking for a video editor",
    "author": "Imperfectionist_povo"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xaybx4/beginner_youtuber_looking_for_an_editor_to_grow/",
-   "platform": "Reddit",
-   "title": "Beginner YouTuber Looking for an editor to grow together with (YouTube, A.i Finance Channel)",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-20T17:24:55+00:00",
-   "snippet": "Hi everyone, this is my first-ever Reddit post, so please bear with me. I want to become a YouTube creator, and I'm starting a channel about A.i Documentry Finance Channel. I can write the scripts and make the voiceovers and visuals with AI tools. The one thing I'm stuck on is editing. I'm not good ...",
-   "found": "2026-10-21T09:13:07+00:00",
-   "matched": "looking for a video editor",
-   "author": "Impressive-Tower-414"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xaxyp9/hiring_youtube_video_editor_longterm/",
-   "platform": "Reddit",
-   "title": "Hiring YouTube Video Editor \u2013 Long-Term Collaboration (Promotional Trade)",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-20T17:11:08+00:00",
-   "snippet": "Looking for a YouTube Video Editor \u2014 Long-Term Promotional Partnership (29K Combined Followers) I'm the creator behind Get Free With Annie, a YouTube and TikTok brand focused on online business opportunities, digital marketing, and honest course reviews. I currently have 13,000 YouTube subscribers a...",
-   "found": "2026-10-21T03:53:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "GetFreeWithAnnie"
-  },
-  {
-   "link": "https://www.reddit.com/r/sidehustleIndia/comments/1xawe4f/",
-   "platform": "Reddit",
-   "title": "Need a video editor right now for one short video (paid)",
-   "community": "r/sidehustleIndia",
-   "group": "F5Bot",
-   "posted": "2026-10-20T17:08:13+00:00",
-   "snippet": "",
-   "found": "2026-10-20T19:02:20+00:00",
-   "matched": "need a video editor",
-   "author": "Delicious_Horse_3174",
-   "also": [
-    {
-     "community": "r/videoeditingindia",
-     "link": "https://www.reddit.com/r/videoeditingindia/comments/1xawelk/"
-    }
-   ]
   }
  ]
 }
