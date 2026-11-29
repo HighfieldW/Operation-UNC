@@ -1,25 +1,63 @@
 {
- "updated": "2026-11-29T08:24:58+00:00",
+ "updated": "2026-11-29T17:29:31+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 6,
+  "searches_failed": 7,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 6
+   "HTTP Error 404: Not Found": 7
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 1,
+   "emails": 3,
+   "posts": 6,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 4
  },
- "cursor": 88,
+ "cursor": 2,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/onlyfansadvice/comments/1y8ci10/",
+   "platform": "Reddit",
+   "title": "Would yall hire a video editor/cameraman thats starting out using your equipment t...",
+   "community": "r/onlyfansadvice",
+   "group": "F5Bot",
+   "posted": "2026-11-29T13:26:11+00:00",
+   "snippet": "",
+   "found": "2026-11-29T17:29:31+00:00",
+   "matched": "hire a video editor",
+   "author": "mrpito254"
+  },
+  {
+   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1y8a8hs/",
+   "platform": "Reddit",
+   "title": "Hey! I\u2019m looking to hire a video editor for a 3-minute, 30-second video for an dar...",
+   "community": "r/FindVideoEditors",
+   "group": "F5Bot",
+   "posted": "2026-11-29T11:02:09+00:00",
+   "snippet": "",
+   "found": "2026-11-29T17:29:31+00:00",
+   "matched": "hire a video editor",
+   "author": "ResponsibleUnion8144",
+   "also": [
+    {
+     "community": "r/YouTubeEditorsForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1y8a8pf/"
+    },
+    {
+     "community": "r/VideoEditingJobs",
+     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1y8a8xv/"
+    },
+    {
+     "community": "r/FindVideoEditors",
+     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1y8a995/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/freelancer_hire/comments/1y80i0u/",
    "platform": "Reddit",
@@ -682,7 +720,13 @@
    "snippet": "",
    "found": "2026-11-20T11:03:40+00:00",
    "matched": "",
-   "author": "EfficiencyIcy5331"
+   "author": "EfficiencyIcy5331",
+   "also": [
+    {
+     "community": "r/FindVideoEditors",
+     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1y8cy3d/"
+    }
+   ]
   },
   {
    "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1y0lzjo/",
@@ -6885,30 +6929,6 @@
    "found": "2026-10-21T03:53:30+00:00",
    "matched": "looking for a video editor",
    "author": "TheFinanceClub"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xazgpd/looking_for_free_editor_to_start/",
-   "platform": "Reddit",
-   "title": "LOOKING FOR FREE EDITOR TO START",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-20T18:06:18+00:00",
-   "snippet": "Hey everyone! I\u2019m looking for a video editor for my YouTube channel. We\u2019re currently at 118 subscribers and looking for someone who wants to grow with us and help build the channel from the ground up. We make fun, comedy-based content, and I\u2019m looking for someone who can edit efficiently, work quick...",
-   "found": "2026-10-21T03:53:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "Mobile-Web-2261"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xaz55b/hi_im_looking_for_a_video_editor_for_regular_work/",
-   "platform": "Reddit",
-   "title": "Hi! I\u2019m looking for a video editor for regular work, mainly for YouTube vlogs and Instagram Reels in the lifestyle, beauty and fashion niches. I\u2019m looking for someone who can work with me on a regular basis. My budget is around \u20b91,000 per video",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-20T17:54:54+00:00",
-   "snippet": "submitted by /u/Chance-Ad7834 [link] [comments]",
-   "found": "2026-10-21T03:53:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "Chance-Ad7834"
   }
  ]
 }
