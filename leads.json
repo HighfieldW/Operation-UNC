@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:29:31+00:00",
+ "updated": "2026-11-29T23:48:30+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,45 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 3,
-   "posts": 6,
+   "emails": 1,
+   "posts": 4,
    "error": ""
   },
-  "duplicates_merged": 4
+  "duplicates_merged": 1
  },
- "cursor": 2,
+ "cursor": 9,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1y8k7bu/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor for personal, family videos.",
+   "community": "r/FindVideoEditors",
+   "group": "F5Bot",
+   "posted": "2026-11-29T19:30:16+00:00",
+   "snippet": "",
+   "found": "2026-11-29T23:48:30+00:00",
+   "matched": "looking for a video editor",
+   "author": "Peterbnoize",
+   "also": [
+    {
+     "community": "r/VideoEditor_forhire",
+     "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1y8kbga/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1y8lsqf/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor (Urgent | One-Time Project)",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2026-11-29T19:30:16+00:00",
+   "snippet": "",
+   "found": "2026-11-29T23:48:30+00:00",
+   "matched": "looking for a video editor",
+   "author": "Salt_Pudding_4092"
+  },
   {
    "link": "https://www.reddit.com/r/onlyfansadvice/comments/1y8ci10/",
    "platform": "Reddit",
@@ -6905,30 +6935,6 @@
    "found": "2026-10-21T09:13:07+00:00",
    "matched": "looking for a video editor",
    "author": "KeayedNA"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xb2um9/hiring_longterm_ugc_video_editor_3050_videosweek/",
-   "platform": "Reddit",
-   "title": "[HIRING] Long-Term UGC Video Editor | 30\u201350 Videos/Week | $0.75\u2013$1.50/Video",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-20T20:12:33+00:00",
-   "snippet": "Hey everyone! I\u2019m a content creator working with 4 different brands, looking for a reliable, long-term editor for TikTok, Instagram Reels, and YouTube Shorts. The edits are very simple. I\u2019ll provide the footage, templates, references, and instructions. Most videos involve trimming clips, adjusting t...",
-   "found": "2026-10-21T03:53:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "shopwavej"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xb1uyo/looking_for_a_video_editor_i_can_help_you_find_one/",
-   "platform": "Reddit",
-   "title": "Looking for a video editor? I can help you find one",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-20T19:35:27+00:00",
-   "snippet": "submitted by /u/TheFinanceClub [link] [comments]",
-   "found": "2026-10-21T03:53:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "TheFinanceClub"
   }
  ]
 }
