@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:04:11+00:00",
+ "updated": "2026-11-30T20:56:52+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,75 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 4,
-   "posts": 9,
+   "emails": 3,
+   "posts": 5,
    "error": ""
   },
-  "duplicates_merged": 3
+  "duplicates_merged": 0
  },
- "cursor": 16,
+ "cursor": 23,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1y9dea3/",
+   "platform": "Reddit",
+   "title": "I want to hire a video editor wanting to make educational content [Hiring]",
+   "community": "r/VideoEditors_forhire",
+   "group": "F5Bot",
+   "posted": "2026-11-30T19:04:15+00:00",
+   "snippet": "",
+   "found": "2026-11-30T20:56:52+00:00",
+   "matched": "hire a video editor",
+   "author": "CryPuzzleheaded6873"
+  },
+  {
+   "link": "https://www.reddit.com/r/SocialMedia_Jobs/comments/1y9899m/",
+   "platform": "Reddit",
+   "title": "[Hiring] Video Editor at Flo Health (Full-time, Hybrid, Lithuania/Ukraine/Poland)",
+   "community": "r/SocialMedia_Jobs",
+   "group": "F5Bot",
+   "posted": "2026-11-30T15:37:25+00:00",
+   "snippet": "",
+   "found": "2026-11-30T20:56:52+00:00",
+   "matched": "hiring a video editor",
+   "author": "Bisade"
+  },
+  {
+   "link": "https://www.reddit.com/r/youtubeindia/comments/1y91fx3/",
+   "platform": "Reddit",
+   "title": "How to spot a bullshitter while hiring a video editor or thumbnail designer",
+   "community": "r/youtubeindia",
+   "group": "F5Bot",
+   "posted": "2026-11-30T08:56:11+00:00",
+   "snippet": "",
+   "found": "2026-11-30T20:56:52+00:00",
+   "matched": "hiring a video editor",
+   "author": "Distinct_Tell_7209"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditing/comments/1y91hix/",
+   "platform": "Reddit",
+   "title": "Need a video editor dm me",
+   "community": "r/VideoEditing",
+   "group": "F5Bot",
+   "posted": "2026-11-30T08:56:11+00:00",
+   "snippet": "",
+   "found": "2026-11-30T20:56:52+00:00",
+   "matched": "hiring a video editor",
+   "author": "shotfromdadome"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1y92ldz/",
+   "platform": "Reddit",
+   "title": "Need a Video Editor to Turn Hours of Footage into Engaging Videos?",
+   "community": "r/VideoEditors_forhire",
+   "group": "F5Bot",
+   "posted": "2026-11-30T08:56:11+00:00",
+   "snippet": "",
+   "found": "2026-11-30T20:56:52+00:00",
+   "matched": "hiring a video editor",
+   "author": "Nafiul9030"
+  },
   {
    "link": "https://www.reddit.com/r/sidehustleIndia/comments/1y8x34w/",
    "platform": "Reddit",
@@ -6881,72 +6941,6 @@
    "found": "2026-10-21T23:04:42+00:00",
    "matched": "need a video editor",
    "author": "hiamsnhuuuu"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xbi85y/hiring_video_editors_15_per_accepted_video_bonuses/",
-   "platform": "Reddit",
-   "title": "Hiring Video Editors | $15 per accepted video + bonuses",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-21T09:10:33+00:00",
-   "snippet": "Hey, we\u2019re looking for video editors for ongoing, long-term work. We need editors who are good with motion tracking, color grading, transitions, sound design, SFX, and overall clean, high-quality editing. This is not basic clip stitching. You should be comfortable working with raw assets and sharing...",
-   "found": "2026-10-21T19:11:59+00:00",
-   "matched": "need a video editor",
-   "author": "imfuryfist",
-   "also": [
-    {
-     "community": "r/FindVideoEditors",
-     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xbi9qy/hiring_video_editors_15_per_accepted_video_bonuses/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditors/comments/1xbfm0o/",
-   "platform": "Reddit",
-   "title": "[PAID] Looking for a Video Editor for a 1-Minute High-Paced Trailer",
-   "community": "r/VideoEditors",
-   "group": "F5Bot",
-   "posted": "2026-10-21T08:29:11+00:00",
-   "snippet": "",
-   "found": "2026-10-21T09:13:07+00:00",
-   "matched": "looking for a video editor",
-   "author": "FriendlyCantaloupe39"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xbhju2/hiring_a_short_form_video_editor/",
-   "platform": "Reddit",
-   "title": "Hiring A Short Form Video Editor",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-21T08:28:02+00:00",
-   "snippet": "Hey all, I run Hippo Floors, an Australian online flooring brand, and I'm looking for a short-form editor to take our Instagram Reels and Meta ads to the next level. Current content: https://www.instagram.com/hippofloors/ Have a look first. If you don't think you can improve on this significantly, p...",
-   "found": "2026-10-21T19:11:59+00:00",
-   "matched": "need a video editor",
-   "author": "Hippofloors"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xbh0i8/were_hiring_a_senior_youtube_video_editor_for_a/",
-   "platform": "Reddit",
-   "title": "We're hiring a Senior YouTube Video Editor for a brand new true crime channel. (India only)",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-21T07:54:19+00:00",
-   "snippet": "If you've edited long-form documentary content that keeps people watching for 40+ minutes, this one is for you. The role: \\- \\~4 videos a month, each 40-50 mins \\- Freelance / contract, ongoing \\- Style inspired by Red File and Dr Insanity Crime \\- Cinematic crime documentaries with archival footage...",
-   "found": "2026-10-21T23:04:42+00:00",
-   "matched": "need a video editor",
-   "author": "Jolly_Inspection_616"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xbe16l/hiring_paid_shortform_ugc_video_editor_remote/",
-   "platform": "Reddit",
-   "title": "[HIRING] - Paid Short-form UGC Video Editor (remote)",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-21T04:53:11+00:00",
-   "snippet": "Looking for an editor for ongoing short-form UGC content (TikTok, Reels, Shorts). Around 7 vids a day (would take around ~2 hours) simple edits: cuts, captions, hooks, music, sometimes b-roll paid monthly, ongoing work if it goes well fast turnaround and consistency matter more than fancy effects (f...",
-   "found": "2026-10-21T23:04:42+00:00",
-   "matched": "need a video editor",
-   "author": "greysanatomy135"
   }
  ]
 }
