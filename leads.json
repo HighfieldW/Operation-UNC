@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:48:30+00:00",
+ "updated": "2026-11-30T07:04:11+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,93 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 4,
+   "emails": 4,
+   "posts": 9,
    "error": ""
   },
-  "duplicates_merged": 1
+  "duplicates_merged": 3
  },
- "cursor": 9,
+ "cursor": 16,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/sidehustleIndia/comments/1y8x34w/",
+   "platform": "Reddit",
+   "title": "Looking for Video Editor; Beginners Welcome",
+   "community": "r/sidehustleIndia",
+   "group": "F5Bot",
+   "posted": "2026-11-30T04:55:14+00:00",
+   "snippet": "",
+   "found": "2026-11-30T07:04:11+00:00",
+   "matched": "looking for a video editor",
+   "author": "LargeCauliflower2529",
+   "also": [
+    {
+     "community": "r/FreelanceIndia",
+     "link": "https://www.reddit.com/r/FreelanceIndia/comments/1y8x45b/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/Thumbnails/comments/1y8xfdb/",
+   "platform": "Reddit",
+   "title": "[HIRING] Looking for a Video Editor/Animator + Thumbnail & Logo Designer for a...",
+   "community": "r/Thumbnails",
+   "group": "F5Bot",
+   "posted": "2026-11-30T04:55:14+00:00",
+   "snippet": "",
+   "found": "2026-11-30T07:04:11+00:00",
+   "matched": "looking for a video editor",
+   "author": "Myax_Gaming"
+  },
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1y8rxi0/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor?",
+   "community": "r/YouTubeEditorForHire",
+   "group": "F5Bot",
+   "posted": "2026-11-30T00:02:11+00:00",
+   "snippet": "",
+   "found": "2026-11-30T07:04:11+00:00",
+   "matched": "looking for a video editor",
+   "author": "WorldlyTap3942"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1y8qr12/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor who can edit my Roblox YouTube videos for free.",
+   "community": "r/VideoEditingRequests",
+   "group": "F5Bot",
+   "posted": "2026-11-30T00:02:11+00:00",
+   "snippet": "",
+   "found": "2026-11-30T07:04:11+00:00",
+   "matched": "looking for a video editor",
+   "author": "justspawn_plays",
+   "also": [
+    {
+     "community": "r/YouTubeEditorsForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1y8qrdl/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1y8ribb/",
+   "platform": "Reddit",
+   "title": "looking for a video editor for funny chatgpt conversations and meme-style videos",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-11-30T00:02:11+00:00",
+   "snippet": "",
+   "found": "2026-11-30T07:04:11+00:00",
+   "matched": "looking for a video editor",
+   "author": "Top-Lingonberry256",
+   "also": [
+    {
+     "community": "r/VideoEditingRequests",
+     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1y8rius/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/FindVideoEditors/comments/1y8k7bu/",
    "platform": "Reddit",
@@ -6869,72 +6947,6 @@
    "found": "2026-10-21T23:04:42+00:00",
    "matched": "need a video editor",
    "author": "greysanatomy135"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xbdyod/hiring_shortform_video_editors_for_canvas_ugc/",
-   "platform": "Reddit",
-   "title": "[Hiring] Short-form video editors for Canvas UGC",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-21T04:49:09+00:00",
-   "snippet": "Looking for an editor for ongoing short-form UGC content (TikTok, Reels, Shorts). Around 7 vids a day (would take around ~2 hours) simple edits: cuts, captions, hooks, music, sometimes b-roll paid monthly, ongoing work if it goes well fast turnaround and consistency matter more than fancy effects (f...",
-   "found": "2026-10-21T19:11:59+00:00",
-   "matched": "need a video editor",
-   "author": "greysanatomy135"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xbb1i7/hiring_indian_gaming_video_editor_shorts_longform/",
-   "platform": "Reddit",
-   "title": "[HIRING] Indian Gaming Video Editor \u2013 Shorts & Long-Form",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-21T02:16:10+00:00",
-   "snippet": "Looking for an Indian gaming video editor for engaging YouTube Shorts and long-form gaming videos (up to 8 minutes). Editor must have experience in editing gaming footage. Requirements: - Must be based in India and accept UPI payments. - PC editing software only: Premiere Pro, Filmora, After Effects...",
-   "found": "2026-10-21T03:53:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "thecuriousguyonline"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xb6umb/looking_for_a_video_editor_to_edit_talking_head/",
-   "platform": "Reddit",
-   "title": "Looking For A Video Editor To Edit Talking Head Commentary Videos Just Need Basically Jump Cuts, Zooms, A Few Ken Burns ( Key Framing) and the Ability To Add Images on the screen in a concise and relevant manner ( I Can provide a script)",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-20T22:58:18+00:00",
-   "snippet": "I Am CerosTV and can provide ref. Videos. if you need to message me videos are 10-15 mins and can offer 40-60$ a video and will be doing 15 videos a month nothing insane or crazy no wild or too complicated with the edits. submitted by /u/CerosTheGod [link] [comments]",
-   "found": "2026-10-21T03:53:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "CerosTheGod"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xb4g8h/hiring_shortform_video_editors_monthly_retainer/",
-   "platform": "Reddit",
-   "title": "[Hiring] Short-form video editors, monthly retainer, 30-50 vids/month (remote)",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-20T21:16:08+00:00",
-   "snippet": "Looking for 3-5 editors for ongoing short-form UGC content (TikTok, Reels, Shorts). 30-50 vids per month per editor simple edits: cuts, captions, hooks, music, sometimes b-roll paid monthly, ongoing work if it goes well fast turnaround and consistency matter more than fancy effects To apply, DM me w...",
-   "found": "2026-10-21T03:53:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "Decent-meler-73",
-   "also": [
-    {
-     "community": "r/VideoEditingRequests",
-     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xb4hfv/hiring_shortform_video_editors_monthly_retainer/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xb3nw0/hiring_professional_video_editor_for_kickstarter/",
-   "platform": "Reddit",
-   "title": "[HIRING] Professional Video Editor for Kickstarter Campaign Video - $300 Fixed Budget",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-20T20:44:49+00:00",
-   "snippet": "Good afternoon fellow Redditors, I'm looking for an experience video editor to help complete the Kickstarter campaign video for Silesia Esports Arena (SEA) , a community-first gaming and esports venue I'm working to establish in Katowice, Poland. This project means a lot to me. SEA is built around t...",
-   "found": "2026-10-21T09:13:07+00:00",
-   "matched": "looking for a video editor",
-   "author": "KeayedNA"
   }
  ]
 }
