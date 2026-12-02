@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:49:17+00:00",
+ "updated": "2026-12-02T07:39:28+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,97 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 4,
-   "posts": 11,
+   "emails": 6,
+   "posts": 12,
    "error": ""
   },
-  "duplicates_merged": 6
+  "duplicates_merged": 2
  },
- "cursor": 30,
+ "cursor": 37,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yagntf/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor? Here's a Sample of My Work!",
+   "community": "r/YouTubeEditorsForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-02T00:07:12+00:00",
+   "snippet": "",
+   "found": "2026-12-02T07:39:28+00:00",
+   "matched": "looking for a video editor",
+   "author": "Drex369963",
+   "also": [
+    {
+     "community": "r/YouTubeEditorsForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yagr1r/"
+    },
+    {
+     "community": "r/VideoEditors_forhire",
+     "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1yagsvg/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/AmdavadClassifieds/comments/1yagqpp/",
+   "platform": "Reddit",
+   "title": "Hiring a Reel Video Editor | \u20b915,000\u2013\u20b920,000/month",
+   "community": "r/AmdavadClassifieds",
+   "group": "F5Bot",
+   "posted": "2026-12-02T00:07:12+00:00",
+   "snippet": "",
+   "found": "2026-12-02T07:39:28+00:00",
+   "matched": "looking for a video editor",
+   "author": "Quietly_Curious24"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yagt3v/",
+   "platform": "Reddit",
+   "title": "Hiring a Reel Video Editor | Ahmedabad | \u20b915,000\u2013\u20b920,000/month",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-02T00:07:12+00:00",
+   "snippet": "",
+   "found": "2026-12-02T07:39:28+00:00",
+   "matched": "looking for a video editor",
+   "author": "Quietly_Curious24"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1ya8ito/",
+   "platform": "Reddit",
+   "title": "[Hiring] Looking for a Video Editor , Jewellery Brand.",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-01T18:59:15+00:00",
+   "snippet": "",
+   "found": "2026-12-02T07:39:28+00:00",
+   "matched": "looking for a video editor",
+   "author": "ZealousidealRide7425"
+  },
+  {
+   "link": "https://www.reddit.com/r/u_lowuzysussy/comments/1ya6hhw/",
+   "platform": "Reddit",
+   "title": "another recent GTA 6 intro I edited \ud83d\udd76\ufe0f Looking for a video editor? HMU \ud83d\udce9",
+   "community": "u/lowuzysussy",
+   "group": "F5Bot",
+   "posted": "2026-12-01T16:31:16+00:00",
+   "snippet": "",
+   "found": "2026-12-02T07:39:28+00:00",
+   "matched": "looking for a video editor",
+   "author": "lowuzysussy"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1y9yze7/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor for a long-term project!",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-01T11:32:10+00:00",
+   "snippet": "",
+   "found": "2026-12-02T07:39:28+00:00",
+   "matched": "looking for a video editor",
+   "author": "Background-Web251"
+  },
   {
    "link": "https://www.reddit.com/r/u_Editing_sensi/comments/1y9wwy5/",
    "platform": "Reddit",
@@ -6885,90 +6967,6 @@
      "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xbsg4x/hiring_hiring_video_editors_50/"
     }
    ]
-  },
-  {
-   "link": "https://www.reddit.com/r/hiring/comments/1xbqe8w/hiring_ai_video_editor_intern_20000month_bonuses/",
-   "platform": "Reddit",
-   "title": "[HIRING] AI video editor Intern (\u20b920,000/month + Bonuses)",
-   "community": "r/hiring",
-   "group": "Hiring boards",
-   "posted": "2026-10-21T15:33:22+00:00",
-   "snippet": "We're building AI powered consumer apps and looking for a creative, AI savvy intern to join our team! If you love experimenting with AI tools, creating realistic AI videos, and making viral content, we'd love to work with you! What You'll Do: - Create realistic, high-quality AI videos using the late...",
-   "found": "2026-10-21T23:04:42+00:00",
-   "matched": "hiring a video editor",
-   "author": "False_Fun_3786"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xbq1s6/paid_looking_for_a_video_editor_project_zomboid/",
-   "platform": "Reddit",
-   "title": "[PAID] Looking for a Video Editor \u2013 Project Zomboid Storytelling Project",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-21T15:20:27+00:00",
-   "snippet": "Hey everyone! I\u2019m a small YouTube creator running a Project Zomboid series called My Life With Burt . I\u2019ve been trying to take a more cinematic, story-driven approach to traditional Let\u2019s Plays, letting the gameplay create its own narrative. Unfortunately, I ran into a pretty frustrating problem wit...",
-   "found": "2026-10-21T19:11:59+00:00",
-   "matched": "need a video editor",
-   "author": "Single_View_3645"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xbofd9/need_editing_work_i_am_an_editor/",
-   "platform": "Reddit",
-   "title": "need editing work, I am an editor",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-21T14:18:29+00:00",
-   "snippet": "hello everyone i am a video editor and I wanna do paid work , heres my portfolio: https://drive.google.com/drive/u/0/mobile/folders/1UsfbL8nc-5ENOHLTbQeQrSMQGWZVWTm4 submitted by /u/Dense-Ad3006 [link] [comments]",
-   "found": "2026-10-21T19:11:59+00:00",
-   "matched": "need a video editor",
-   "author": "Dense-Ad3006",
-   "also": [
-    {
-     "community": "r/HireAnEditor",
-     "link": "https://www.reddit.com/r/HireAnEditor/comments/1xbofi0/need_editing_work_i_am_an_editor/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xboaoj/looking_for_raw_footage_to_practice_video_editing/",
-   "platform": "Reddit",
-   "title": "Looking for Raw Footage to Practice Video Editing",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-21T14:13:25+00:00",
-   "snippet": "Hey everyone! I'm a video editor looking for raw clips to practice and experiment with different editing styles. I'm interested in editing creative Reels, ads, funky/artistic videos, and photo edits. If you have unused footage or clips you're comfortable sharing, I'd love to work with them! Just to ...",
-   "found": "2026-10-21T23:04:42+00:00",
-   "matched": "need a video editor",
-   "author": "AdWeak7606"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xbmoei/creepygaming_looking_for_video_editors/",
-   "platform": "Reddit",
-   "title": "\ud83c\udfae CREEPYGAMING \u2014 LOOKING FOR VIDEO EDITORS!",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-21T13:07:28+00:00",
-   "snippet": "Edited: I see furious people in the comment section raging over the pay. This is a HOBBY based project with some money on the side for people who are beginners, need a side gig, are interested or just want some side quests. If you think the payment is too little for you, then scroll away. Its litera...",
-   "found": "2026-10-21T23:04:42+00:00",
-   "matched": "need a video editor",
-   "author": "Top_Gain2728",
-   "also": [
-    {
-     "community": "r/CreatorServices",
-     "link": "https://www.reddit.com/r/CreatorServices/comments/1xbmtfe/creepygaming_looking_for_video_editors/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xblo3c/hiring_looking_for_game_development_devlog_shorts/",
-   "platform": "Reddit",
-   "title": "[HIRING] Looking For Game Development Devlog shorts Editor",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-21T12:22:07+00:00",
-   "snippet": "We are currently seeking a skilled Video Editor to transform our game development recordings into engaging, short form content. The ideal candidate will know how to craft a strong hook and clearly explain our game and the new mechanics in a fun and captivating way boosting engagement. We are looking...",
-   "found": "2026-10-21T19:11:59+00:00",
-   "matched": "need a video editor",
-   "author": "zulak010"
   }
  ]
 }
