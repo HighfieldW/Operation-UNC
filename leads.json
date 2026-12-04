@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:57:15+00:00",
+ "updated": "2026-12-04T07:05:27+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,73 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 7,
-   "posts": 11,
+   "emails": 5,
+   "posts": 15,
    "error": ""
   },
   "duplicates_merged": 4
  },
- "cursor": 44,
+ "cursor": 51,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/SmallYTChannel/comments/1yc5ajz/",
+   "platform": "Reddit",
+   "title": "Looking for people who need a video editor!",
+   "community": "r/SmallYTChannel",
+   "group": "F5Bot",
+   "posted": "2026-12-03T23:03:13+00:00",
+   "snippet": "",
+   "found": "2026-12-04T07:05:27+00:00",
+   "matched": "need a video editor",
+   "author": "We_are_the-Devil",
+   "also": [
+    {
+     "community": "r/YouTubeEditorsForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yc5b9i/"
+    },
+    {
+     "community": "r/Smallyoutubechannels",
+     "link": "https://www.reddit.com/r/Smallyoutubechannels/comments/1yc5f72/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1ybv5ql/",
+   "platform": "Reddit",
+   "title": "(Hiring) I'm looking for a video editor - with per reel budget 350-400 im just sta...",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-03T15:40:40+00:00",
+   "snippet": "",
+   "found": "2026-12-04T07:05:27+00:00",
+   "matched": "looking for a video editor",
+   "author": "Ok-Albatross-8366"
+  },
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1ybv64n/",
+   "platform": "Reddit",
+   "title": "(Hiring) I'm looking for a video editor - with per reel budget 350-400rs im just s...",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-03T15:40:40+00:00",
+   "snippet": "",
+   "found": "2026-12-04T07:05:27+00:00",
+   "matched": "looking for a video editor",
+   "author": "Ok-Albatross-8366"
+  },
+  {
+   "link": "https://www.reddit.com/r/DigitalMarketingIndia/comments/1ybqyjg/",
+   "platform": "Reddit",
+   "title": "[Hiring] Video Editor Intern, Sector 57 Gurugram | 4 months | \u20b915k/month stipend",
+   "community": "r/DigitalMarketingIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-03T12:41:13+00:00",
+   "snippet": "",
+   "found": "2026-12-04T07:05:27+00:00",
+   "matched": "hiring a video editor",
+   "author": "Dark_soul1807"
+  },
   {
    "link": "https://www.reddit.com/r/slavelabour/comments/1ybeeps/",
    "platform": "Reddit",
@@ -121,6 +179,14 @@
     {
      "community": "r/VideoEditors_forhire",
      "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1yagsvg/"
+    },
+    {
+     "community": "r/VideoEditors",
+     "link": "https://www.reddit.com/r/VideoEditors/comments/1ybsj89/"
+    },
+    {
+     "community": "r/VideoEditingConnect",
+     "link": "https://www.reddit.com/r/VideoEditingConnect/comments/1ybsjrh/"
     }
    ]
   },
@@ -2081,18 +2147,6 @@
    ]
   },
   {
-   "link": "https://www.reddit.com/r/Nigeria/comments/1xrl19n/",
-   "platform": "Reddit",
-   "title": "Hiring a video editor",
-   "community": "r/Nigeria",
-   "group": "F5Bot",
-   "posted": "2026-11-09T09:02:00+00:00",
-   "snippet": "",
-   "found": "2026-11-09T15:37:36+00:00",
-   "matched": "need a video editor",
-   "author": "PineappleFun5087"
-  },
-  {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1xrkyf4/",
    "platform": "Reddit",
    "title": "Need a video editor (urgent)",
@@ -2103,6 +2157,18 @@
    "found": "2026-11-09T15:37:36+00:00",
    "matched": "need a video editor",
    "author": "Aspire_greatness"
+  },
+  {
+   "link": "https://www.reddit.com/r/Nigeria/comments/1xrl19n/",
+   "platform": "Reddit",
+   "title": "Hiring a video editor",
+   "community": "r/Nigeria",
+   "group": "F5Bot",
+   "posted": "2026-11-09T09:02:00+00:00",
+   "snippet": "",
+   "found": "2026-11-09T15:37:36+00:00",
+   "matched": "need a video editor",
+   "author": "PineappleFun5087"
   },
   {
    "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xrhd6f/hiring_shortform_video_editor_youtube_shorts/",
@@ -2617,18 +2683,6 @@
    ]
   },
   {
-   "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1xpxdtq/",
-   "platform": "Reddit",
-   "title": "Looking for a Video Editor",
-   "community": "r/VideoEditor_forhire",
-   "group": "F5Bot",
-   "posted": "2026-11-07T06:26:43+00:00",
-   "snippet": "",
-   "found": "2026-11-07T09:45:19+00:00",
-   "matched": "looking for a video editor",
-   "author": "9c4o51"
-  },
-  {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1xpyjk4/",
    "platform": "Reddit",
    "title": "Need a video editor",
@@ -2639,6 +2693,18 @@
    "found": "2026-11-07T09:45:19+00:00",
    "matched": "looking for a video editor",
    "author": "whatif0is0"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1xpxdtq/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor",
+   "community": "r/VideoEditor_forhire",
+   "group": "F5Bot",
+   "posted": "2026-11-07T06:26:43+00:00",
+   "snippet": "",
+   "found": "2026-11-07T09:45:19+00:00",
+   "matched": "looking for a video editor",
+   "author": "9c4o51"
   },
   {
    "link": "https://www.reddit.com/r/FreelanceIndia/comments/1xpxhi2/",
@@ -6929,60 +6995,6 @@
      "link": "https://www.reddit.com/r/HireAnEditor/comments/1xcbswz/"
     }
    ]
-  },
-  {
-   "link": "https://www.reddit.com/r/editors/comments/1xcco9j/",
-   "platform": "Reddit",
-   "title": "Looking for a Video Editor for a 1-Minute Film | $200 Budget",
-   "community": "r/editors",
-   "group": "F5Bot",
-   "posted": "2026-10-22T08:14:09+00:00",
-   "snippet": "",
-   "found": "2026-10-22T09:15:47+00:00",
-   "matched": "need a video editor",
-   "author": "kartarkasturi"
-  },
-  {
-   "link": "https://www.reddit.com/r/sidehustleIndia/comments/1xc8174/",
-   "platform": "Reddit",
-   "title": "Need a video editor (2 short videos per day) 100 per video. 1200 to 1400 weekly.",
-   "community": "r/sidehustleIndia",
-   "group": "F5Bot",
-   "posted": "2026-10-22T05:42:10+00:00",
-   "snippet": "",
-   "found": "2026-10-22T09:15:47+00:00",
-   "matched": "need a video editor",
-   "author": "AffectionateEdge6816"
-  },
-  {
-   "link": "https://www.reddit.com/r/aivideos/comments/1xca37y/",
-   "platform": "Reddit",
-   "title": "Need a video editor for Real Estate Land Dev Project",
-   "community": "r/aivideos",
-   "group": "F5Bot",
-   "posted": "2026-10-22T05:42:10+00:00",
-   "snippet": "",
-   "found": "2026-10-22T09:15:47+00:00",
-   "matched": "need a video editor",
-   "author": "Traditional_Pipe580",
-   "also": [
-    {
-     "community": "r/EditingVideo",
-     "link": "https://www.reddit.com/r/EditingVideo/comments/1xca3mg/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/editors/comments/1xca4fi/",
-   "platform": "Reddit",
-   "title": "Need a video editor for Real Estate Land Dev Project ($50 budget)",
-   "community": "r/editors",
-   "group": "F5Bot",
-   "posted": "2026-10-22T05:42:10+00:00",
-   "snippet": "",
-   "found": "2026-10-22T09:15:47+00:00",
-   "matched": "need a video editor",
-   "author": "Traditional_Pipe580"
   }
  ]
 }
