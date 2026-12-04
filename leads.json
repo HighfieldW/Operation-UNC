@@ -1,25 +1,85 @@
 {
- "updated": "2026-12-04T16:42:34+00:00",
+ "updated": "2026-12-04T23:40:07+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
    "emails": 2,
-   "posts": 5,
+   "posts": 7,
    "error": ""
   },
-  "duplicates_merged": 3
+  "duplicates_merged": 0
  },
- "cursor": 58,
+ "cursor": 64,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1ycy3ea/",
+   "platform": "Reddit",
+   "title": "Looking for SHORT FORM EDITOR",
+   "community": "r/FindVideoEditors",
+   "group": "F5Bot",
+   "posted": "2026-12-04T20:42:12+00:00",
+   "snippet": "",
+   "found": "2026-12-04T23:40:07+00:00",
+   "matched": "looking for a video editor",
+   "author": "PositionMinute7201"
+  },
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1ycxq2r/",
+   "platform": "Reddit",
+   "title": "Need a video editor who has very good knowledge of tech media and can make edits l...",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-04T20:42:12+00:00",
+   "snippet": "",
+   "found": "2026-12-04T23:40:07+00:00",
+   "matched": "looking for a video editor",
+   "author": "dadofgods"
+  },
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1ycxra2/",
+   "platform": "Reddit",
+   "title": "Hiring a video editor who has very good knowledge of tech media and can make edits...",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-04T20:42:12+00:00",
+   "snippet": "",
+   "found": "2026-12-04T23:40:07+00:00",
+   "matched": "looking for a video editor",
+   "author": "dadofgods"
+  },
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1ycxt2g/",
+   "platform": "Reddit",
+   "title": "Hiring a video editor who has a very good knowledge of tech media. Budget \u20b92000 pe...",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-04T20:42:12+00:00",
+   "snippet": "",
+   "found": "2026-12-04T23:40:07+00:00",
+   "matched": "looking for a video editor",
+   "author": "dadofgods"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1ycsj7k/",
+   "platform": "Reddit",
+   "title": "\ud83c\udfac Hiring a Video Editor for StayCabs | $500/Month",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-04T18:32:10+00:00",
+   "snippet": "",
+   "found": "2026-12-04T23:40:07+00:00",
+   "matched": "hiring a video editor",
+   "author": "theclausof"
+  },
   {
    "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1ycikkc/",
    "platform": "Reddit",
@@ -6941,66 +7001,6 @@
    "found": "2026-10-23T21:56:29+00:00",
    "matched": "looking for a video editor",
    "author": "Illustrious-Way7992"
-  },
-  {
-   "link": "https://www.reddit.com/r/NewTubers/comments/1xcl0m2/need_a_free_video_editor_for_youtube_and_tiktok/",
-   "platform": "Reddit",
-   "title": "Need a free video editor for YouTube and tiktok",
-   "community": "r/NewTubers",
-   "group": "Creators",
-   "posted": "2026-10-22T15:02:59+00:00",
-   "snippet": "Hey! I'm looking for an experienced video editor to help grow my YouTube and TikTok gaming content. You must edit well, have some previous editing experience, speak English, and have Discord. Being from Europe is preferred, but not required! I can't offer upfront payment, but if the content starts m...",
-   "found": "2026-10-23T03:57:30+00:00",
-   "matched": "paying video editor",
-   "author": "SoulFragss"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xcizwq/looking_for_a_free_editor_for_my_streams/",
-   "platform": "Reddit",
-   "title": "Looking for a free editor for my streams",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-22T13:45:02+00:00",
-   "snippet": "Looking for a FREE gaming clip editor for my Twitch streams Hey! I\u2019m a small PS5 streamer trying to grow my Twitch, YouTube Shorts and TikTok. I mainly play games like GTA, Minecraft and Warzone. I\u2019m looking for someone who would be happy to clip the best moments from my streams and turn them into s...",
-   "found": "2026-10-23T21:56:29+00:00",
-   "matched": "looking for a video editor",
-   "author": "Real_Improvement173"
-  },
-  {
-   "link": "https://www.reddit.com/r/editors/comments/1xccpcf/",
-   "platform": "Reddit",
-   "title": "Looking for a Video Editor for a 1-Minute Film",
-   "community": "r/editors",
-   "group": "F5Bot",
-   "posted": "2026-10-22T10:16:11+00:00",
-   "snippet": "",
-   "found": "2026-10-22T14:56:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "kartarkasturi"
-  },
-  {
-   "link": "https://www.reddit.com/r/nairobi/comments/1xce978/",
-   "platform": "Reddit",
-   "title": "Looking for a video editor for a YT video (swahili needed)",
-   "community": "r/nairobi",
-   "group": "F5Bot",
-   "posted": "2026-10-22T10:16:11+00:00",
-   "snippet": "",
-   "found": "2026-10-22T14:56:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "Worldly_Two8192"
-  },
-  {
-   "link": "https://www.reddit.com/r/nairobi/comments/1xceb96/",
-   "platform": "Reddit",
-   "title": "Looking for a video editor for a Youtube video",
-   "community": "r/nairobi",
-   "group": "F5Bot",
-   "posted": "2026-10-22T10:16:11+00:00",
-   "snippet": "",
-   "found": "2026-10-22T14:56:30+00:00",
-   "matched": "looking for a video editor",
-   "author": "Worldly_Two8192"
   }
  ]
 }
