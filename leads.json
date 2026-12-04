@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:05:27+00:00",
+ "updated": "2026-12-04T16:42:34+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,27 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 5,
-   "posts": 15,
+   "emails": 2,
+   "posts": 5,
    "error": ""
   },
-  "duplicates_merged": 4
+  "duplicates_merged": 3
  },
- "cursor": 51,
+ "cursor": 58,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1ycikkc/",
+   "platform": "Reddit",
+   "title": "\ud83c\udfac Looking for creators who need a video editor! ($30\u2013$40 per edit)",
+   "community": "r/YouTubeEditorsForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-04T09:54:11+00:00",
+   "snippet": "",
+   "found": "2026-12-04T16:42:34+00:00",
+   "matched": "need a video editor",
+   "author": "abdulmuiz_07"
+  },
   {
    "link": "https://www.reddit.com/r/SmallYTChannel/comments/1yc5ajz/",
    "platform": "Reddit",
@@ -311,6 +323,18 @@
     {
      "community": "r/HireAnEditor",
      "link": "https://www.reddit.com/r/HireAnEditor/comments/1y9xpcz/"
+    },
+    {
+     "community": "r/HireAnEditor",
+     "link": "https://www.reddit.com/r/HireAnEditor/comments/1ycjsvm/"
+    },
+    {
+     "community": "r/FindVideoEditors",
+     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1ycjtab/"
+    },
+    {
+     "community": "r/videoeditors_hiring",
+     "link": "https://www.reddit.com/r/videoeditors_hiring/comments/1ycjtjk/"
     }
    ]
   },
@@ -6977,24 +7001,6 @@
    "found": "2026-10-22T14:56:30+00:00",
    "matched": "looking for a video editor",
    "author": "Worldly_Two8192"
-  },
-  {
-   "link": "https://www.reddit.com/r/videoeditingindia/comments/1xcbs3o/",
-   "platform": "Reddit",
-   "title": "HIRING] Short-Form Video Editor \u2014 Paid Trial \u20b9600/reel (Instagram \u2192 LinkedIn)",
-   "community": "r/videoeditingindia",
-   "group": "F5Bot",
-   "posted": "2026-10-22T08:14:09+00:00",
-   "snippet": "",
-   "found": "2026-10-22T09:15:47+00:00",
-   "matched": "need a video editor",
-   "author": "Physical_Fly_6299",
-   "also": [
-    {
-     "community": "r/HireAnEditor",
-     "link": "https://www.reddit.com/r/HireAnEditor/comments/1xcbswz/"
-    }
-   ]
   }
  ]
 }
