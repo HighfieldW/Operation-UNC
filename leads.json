@@ -1,25 +1,47 @@
 {
- "updated": "2026-12-05T16:11:07+00:00",
+ "updated": "2026-12-05T22:56:38+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 6,
+  "searches_failed": 7,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 6
+   "HTTP Error 404: Not Found": 7
   },
   "f5bot": {
    "configured": true,
-   "emails": 4,
-   "posts": 16,
+   "emails": 2,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 5
+  "duplicates_merged": 2
  },
- "cursor": 76,
+ "cursor": 83,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1ydmo3g/",
+   "platform": "Reddit",
+   "title": "\ud83c\udfac NEED A VIDEO EDITOR? I'VE GOT YOU COVERED.",
+   "community": "r/YouTubeEditorsForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-05T19:07:14+00:00",
+   "snippet": "",
+   "found": "2026-12-05T22:56:38+00:00",
+   "matched": "need a video editor",
+   "author": "Curious-Okra5598",
+   "also": [
+    {
+     "community": "r/VideoEditors_forhire",
+     "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1ydmpaj/"
+    },
+    {
+     "community": "r/VideoEditor_forhire",
+     "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1ydmq5t/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1ydenhr/",
    "platform": "Reddit",
@@ -2329,18 +2351,6 @@
    ]
   },
   {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xrkyf4/",
-   "platform": "Reddit",
-   "title": "Need a video editor (urgent)",
-   "community": "r/HireAnEditor",
-   "group": "F5Bot",
-   "posted": "2026-11-09T09:02:00+00:00",
-   "snippet": "",
-   "found": "2026-11-09T15:37:36+00:00",
-   "matched": "need a video editor",
-   "author": "Aspire_greatness"
-  },
-  {
    "link": "https://www.reddit.com/r/Nigeria/comments/1xrl19n/",
    "platform": "Reddit",
    "title": "Hiring a video editor",
@@ -2351,6 +2361,18 @@
    "found": "2026-11-09T15:37:36+00:00",
    "matched": "need a video editor",
    "author": "PineappleFun5087"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xrkyf4/",
+   "platform": "Reddit",
+   "title": "Need a video editor (urgent)",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-11-09T09:02:00+00:00",
+   "snippet": "",
+   "found": "2026-11-09T15:37:36+00:00",
+   "matched": "need a video editor",
+   "author": "Aspire_greatness"
   },
   {
    "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xrhd6f/hiring_shortform_video_editor_youtube_shorts/",
@@ -7015,18 +7037,6 @@
    "found": "2026-10-23T21:56:29+00:00",
    "matched": "looking for a video editor",
    "author": "Jigglypuff_Tate"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xcuuvw/looking_for_an_editor_to_join_our_youtube_team/",
-   "platform": "Reddit",
-   "title": "Looking for an editor to join our YouTube team (Swiss Moments)",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-22T21:07:17+00:00",
-   "snippet": "We run a YouTube channel called Swiss Moments (@SwissMomentsOfficial). We both live in Switzerland and make videos about life here. Right now we do everything ourselves, and we're looking for an editor who wants to join the team and be part of the project long-term. Just so it's clear from the start...",
-   "found": "2026-10-24T10:33:12+00:00",
-   "matched": "need a video editor",
-   "author": "BiscottiWRLD"
   }
  ]
 }
