@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:40:07+00:00",
+ "updated": "2026-12-05T06:46:16+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 6,
@@ -11,15 +11,27 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 2,
-   "posts": 7,
+   "emails": 1,
+   "posts": 1,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 64,
+ "cursor": 70,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1yd3lu2/",
+   "platform": "Reddit",
+   "title": "\ud83c\udfac NEED A VIDEO EDITOR? LET'S WORK TOGETHER.",
+   "community": "r/FindVideoEditors",
+   "group": "F5Bot",
+   "posted": "2026-12-05T02:12:15+00:00",
+   "snippet": "",
+   "found": "2026-12-05T06:46:16+00:00",
+   "matched": "need a video editor",
+   "author": "Curious-Okra5598"
+  },
   {
    "link": "https://www.reddit.com/r/FindVideoEditors/comments/1ycy3ea/",
    "platform": "Reddit",
@@ -6989,18 +7001,6 @@
    "found": "2026-10-24T10:33:12+00:00",
    "matched": "need a video editor",
    "author": "NotJuicedUtd"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xcm7bu/hiring_looking_for_a_short_form_gaming_meme/",
-   "platform": "Reddit",
-   "title": "[HIRING] Looking for a short form gaming meme editor/creator",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-22T15:46:47+00:00",
-   "snippet": "The criteria: Basically its a gaming software social account which needs popularity. Take a look at SignalRGB's content, its a software about an RGB software but they never post about their software, its always funny memes like a dude breaking pcs or something along the lines of that. Take inspirati...",
-   "found": "2026-10-23T21:56:29+00:00",
-   "matched": "looking for a video editor",
-   "author": "Illustrious-Way7992"
   }
  ]
 }
