@@ -1,25 +1,49 @@
 {
- "updated": "2026-12-06T12:59:45+00:00",
+ "updated": "2026-12-06T21:13:11+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 0,
+   "emails": 2,
+   "posts": 2,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 4,
+ "cursor": 10,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1yearqx/",
+   "platform": "Reddit",
+   "title": "Hiring ! Looking for a Video Editor for a Gaming YouTube Channel (India)",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-06T16:03:15+00:00",
+   "snippet": "",
+   "found": "2026-12-06T21:13:11+00:00",
+   "matched": "looking for a video editor",
+   "author": "purple_jelly30"
+  },
+  {
+   "link": "https://www.reddit.com/r/GenZpk/comments/1yeb1pk/",
+   "platform": "Reddit",
+   "title": "Looking for a Basic Skills Video editor",
+   "community": "r/GenZpk",
+   "group": "F5Bot",
+   "posted": "2026-12-06T16:03:15+00:00",
+   "snippet": "",
+   "found": "2026-12-06T21:13:11+00:00",
+   "matched": "looking for a video editor",
+   "author": "Comfortable_Bat_8380"
+  },
   {
    "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1ydmo3g/",
    "platform": "Reddit",
@@ -7013,30 +7037,6 @@
    "found": "2026-10-23T09:15:18+00:00",
    "matched": "need a video editor",
    "author": "Educational_Put5573"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1xcx1uq/",
-   "platform": "Reddit",
-   "title": "Need a video editor who actually improves your content?",
-   "community": "r/VideoEditingJobs",
-   "group": "F5Bot",
-   "posted": "2026-10-23T00:42:09+00:00",
-   "snippet": "",
-   "found": "2026-10-23T03:57:30+00:00",
-   "matched": "need a video editor",
-   "author": "Street-Honeydew-9983"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xcv4x9/hiring_editor_for_indian_gaming_youtube_channel/",
-   "platform": "Reddit",
-   "title": "[HIRING] Editor for INDIAN Gaming YouTube Channel",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-22T21:18:33+00:00",
-   "snippet": "**Post Intended only for Indians** Hello \ud83d\udc4b I am looking for an editor for my Gaming Channel ( Faceless) \\- I am looking for reliable and long term editor. \\- A person having good knowledge of funny sfx , motion graphics , memes placement is required . \\- The videos are going to be of fun kinda games...",
-   "found": "2026-10-23T21:56:29+00:00",
-   "matched": "looking for a video editor",
-   "author": "Jigglypuff_Tate"
   }
  ]
 }
