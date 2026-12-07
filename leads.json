@@ -1,25 +1,77 @@
 {
- "updated": "2026-12-07T03:06:01+00:00",
+ "updated": "2026-12-07T14:51:23+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 6,
+  "searches_failed": 7,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 6
+   "HTTP Error 404: Not Found": 7
   },
   "f5bot": {
    "configured": true,
-   "emails": 2,
-   "posts": 11,
+   "emails": 4,
+   "posts": 10,
    "error": ""
   },
-  "duplicates_merged": 10
+  "duplicates_merged": 5
  },
- "cursor": 16,
+ "cursor": 23,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1yf1oxu/",
+   "platform": "Reddit",
+   "title": "\ud83c\udfac Looking for a video editor?",
+   "community": "r/FindVideoEditors",
+   "group": "F5Bot",
+   "posted": "2026-12-07T12:41:11+00:00",
+   "snippet": "",
+   "found": "2026-12-07T14:51:23+00:00",
+   "matched": "looking for a video editor",
+   "author": "said__icn",
+   "also": [
+    {
+     "community": "r/VideoEditingRequests",
+     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1yf1qbz/"
+    },
+    {
+     "community": "r/VideoEditors_forhire",
+     "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1yf1raj/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yf1lgl/",
+   "platform": "Reddit",
+   "title": "\ud83c\udfac Looking for a video editor?I",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-07T12:41:11+00:00",
+   "snippet": "",
+   "found": "2026-12-07T14:51:23+00:00",
+   "matched": "looking for a video editor",
+   "author": "said__icn"
+  },
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yeu9m6/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor? I'm Open for New Projects!",
+   "community": "r/YouTubeEditorsForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-07T06:47:11+00:00",
+   "snippet": "",
+   "found": "2026-12-07T14:51:23+00:00",
+   "matched": "looking for a video editor",
+   "author": "stormmotion_s",
+   "also": [
+    {
+     "community": "r/HireAnEditor",
+     "link": "https://www.reddit.com/r/HireAnEditor/comments/1yeu9qm/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yeo2tw/",
    "platform": "Reddit",
@@ -737,6 +789,14 @@
     {
      "community": "r/YouTubeEditorsForHire",
      "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1y8qrdl/"
+    },
+    {
+     "community": "r/VideoEditingRequests",
+     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1yf03le/"
+    },
+    {
+     "community": "r/FindVideoEditors",
+     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1yf05k7/"
     }
    ]
   },
@@ -7037,48 +7097,6 @@
    "found": "2026-10-24T10:33:12+00:00",
    "matched": "need a video editor",
    "author": "Cricket5656"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xd6ew4/hiring_video_editor_remote_ongoing_work/",
-   "platform": "Reddit",
-   "title": "[Hiring] Video Editor \u2014 Remote, Ongoing Work",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-23T06:28:54+00:00",
-   "snippet": "Looking for a skilled video editor for short-form content, reels, YouTube Shorts, talking-head videos, and engaging social media edits. Experience with AI video tools is a plus. Interested? DM me your portfolio, editing tools you use. submitted by /u/ProperFact1117 [link] [comments]",
-   "found": "2026-10-24T10:33:12+00:00",
-   "matched": "need a video editor",
-   "author": "ProperFact1117"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xd5klh/hiring_roblox_and_minecraft_video_editors/",
-   "platform": "Reddit",
-   "title": "[HIRING] Roblox and Minecraft Video Editors",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-23T05:39:38+00:00",
-   "snippet": "[HIRING] Roblox and Minecraft Video Editors We\u2019re expanding our production team and looking for experienced, high-volume video editors who treat editing as a profession - not a casual hobby. We care about your speed, technical execution, and story pacing. We do not care about degrees, diplomas, or t...",
-   "found": "2026-10-23T21:56:29+00:00",
-   "matched": "need a video editor",
-   "author": "Grouchy_Natural_2177",
-   "also": [
-    {
-     "community": "r/VideoEditingRequests",
-     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xd5kzw/hiring_roblox_and_minecraft_video_editors/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditors/comments/1xd2k5y/",
-   "platform": "Reddit",
-   "title": "does anybody need a video editor?",
-   "community": "r/VideoEditors",
-   "group": "F5Bot",
-   "posted": "2026-10-23T04:58:13+00:00",
-   "snippet": "",
-   "found": "2026-10-23T09:15:18+00:00",
-   "matched": "need a video editor",
-   "author": "Educational_Put5573"
   }
  ]
 }
