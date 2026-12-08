@@ -1,25 +1,55 @@
 {
- "updated": "2026-12-07T14:51:23+00:00",
+ "updated": "2026-12-08T04:05:09+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
-   "emails": 4,
-   "posts": 10,
+   "emails": 2,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 5
+  "duplicates_merged": 1
  },
- "cursor": 23,
+ "cursor": 29,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/PakGamers/comments/1yf5hxj/",
+   "platform": "Reddit",
+   "title": "Looking to hire a video editor",
+   "community": "r/PakGamers",
+   "group": "F5Bot",
+   "posted": "2026-12-07T17:10:13+00:00",
+   "snippet": "",
+   "found": "2026-12-08T04:05:09+00:00",
+   "matched": "hire a video editor",
+   "author": "Djninja76"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yf89b7/",
+   "platform": "Reddit",
+   "title": "Hiring a Video Editor ( Minecraft Video Editor ) $40 max",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-07T17:10:13+00:00",
+   "snippet": "",
+   "found": "2026-12-08T04:05:09+00:00",
+   "matched": "hire a video editor",
+   "author": "BlindShade_",
+   "also": [
+    {
+     "community": "r/VideoEditingJobs",
+     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yf89jn/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/FindVideoEditors/comments/1yf1oxu/",
    "platform": "Reddit",
@@ -197,6 +227,24 @@
    "author": "ContractOdd3920"
   },
   {
+   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yde1l9/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor",
+   "community": "r/YouTubeEditorsForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-05T09:48:35+00:00",
+   "snippet": "",
+   "found": "2026-12-05T16:11:07+00:00",
+   "matched": "looking for a video editor",
+   "author": "No_Bad6208",
+   "also": [
+    {
+     "community": "r/VideoEditingConnect",
+     "link": "https://www.reddit.com/r/VideoEditingConnect/comments/1yde1vd/"
+    }
+   ]
+  },
+  {
    "link": "https://www.reddit.com/r/VideoEditing/comments/1yddztd/",
    "platform": "Reddit",
    "title": "Need a video editor",
@@ -229,24 +277,6 @@
    "found": "2026-12-05T16:11:07+00:00",
    "matched": "looking for a video editor",
    "author": "Responsible_Smile24"
-  },
-  {
-   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yde1l9/",
-   "platform": "Reddit",
-   "title": "Looking for a video editor",
-   "community": "r/YouTubeEditorsForHire",
-   "group": "F5Bot",
-   "posted": "2026-12-05T09:48:35+00:00",
-   "snippet": "",
-   "found": "2026-12-05T16:11:07+00:00",
-   "matched": "looking for a video editor",
-   "author": "No_Bad6208",
-   "also": [
-    {
-     "community": "r/VideoEditingConnect",
-     "link": "https://www.reddit.com/r/VideoEditingConnect/comments/1yde1vd/"
-    }
-   ]
   },
   {
    "link": "https://www.reddit.com/r/FindVideoEditors/comments/1yd3lu2/",
@@ -3025,18 +3055,6 @@
    ]
   },
   {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xpyjk4/",
-   "platform": "Reddit",
-   "title": "Need a video editor",
-   "community": "r/HireAnEditor",
-   "group": "F5Bot",
-   "posted": "2026-11-07T06:26:43+00:00",
-   "snippet": "",
-   "found": "2026-11-07T09:45:19+00:00",
-   "matched": "looking for a video editor",
-   "author": "whatif0is0"
-  },
-  {
    "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1xpxdtq/",
    "platform": "Reddit",
    "title": "Looking for a Video Editor",
@@ -3047,6 +3065,18 @@
    "found": "2026-11-07T09:45:19+00:00",
    "matched": "looking for a video editor",
    "author": "9c4o51"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xpyjk4/",
+   "platform": "Reddit",
+   "title": "Need a video editor",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-11-07T06:26:43+00:00",
+   "snippet": "",
+   "found": "2026-11-07T09:45:19+00:00",
+   "matched": "looking for a video editor",
+   "author": "whatif0is0"
   },
   {
    "link": "https://www.reddit.com/r/FreelanceIndia/comments/1xpxhi2/",
@@ -7073,30 +7103,6 @@
    "found": "2026-10-23T14:44:39+00:00",
    "matched": "hiring a video editor",
    "author": "PatiencePlastic2264"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xd7vgp/",
-   "platform": "Reddit",
-   "title": "Need a Video Editor? I Can Help You Find the Right Fit \ud83c\udfac",
-   "community": "r/HireAnEditor",
-   "group": "F5Bot",
-   "posted": "2026-10-23T09:16:39+00:00",
-   "snippet": "",
-   "found": "2026-10-23T14:44:39+00:00",
-   "matched": "hiring a video editor",
-   "author": "Altruistic-Wealth358"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xd8qmb/looking_for_a_videographer_and_editor/",
-   "platform": "Reddit",
-   "title": "Looking for a videographer and editor",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-23T08:52:03+00:00",
-   "snippet": "Hey everyone, I\u2019m looking for a videographer and editor for some sports related social media content. The required person needs to be at the event for 6hrs with me and editing whilst we are there so I can post real time footage. Days will vary but each day will be up to 6hrs long maximum. I mainly m...",
-   "found": "2026-10-24T10:33:12+00:00",
-   "matched": "need a video editor",
-   "author": "Cricket5656"
   }
  ]
 }
