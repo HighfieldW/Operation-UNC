@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:20:50+00:00",
+ "updated": "2026-12-09T16:06:52+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,67 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 4,
-   "posts": 17,
+   "emails": 6,
+   "posts": 8,
    "error": ""
   },
-  "duplicates_merged": 4
+  "duplicates_merged": 3
  },
- "cursor": 43,
+ "cursor": 50,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1ygotqn/",
+   "platform": "Reddit",
+   "title": "Need a video editor who masters AI?",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-09T14:27:17+00:00",
+   "snippet": "",
+   "found": "2026-12-09T16:06:52+00:00",
+   "matched": "need a video editor",
+   "author": "Several_Cicada_787",
+   "also": [
+    {
+     "community": "r/AIContentAutomators",
+     "link": "https://www.reddit.com/r/AIContentAutomators/comments/1ygou1h/"
+    },
+    {
+     "community": "r/VideoEditors",
+     "link": "https://www.reddit.com/r/VideoEditors/comments/1ygoyxn/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1ygm0uc/",
+   "platform": "Reddit",
+   "title": "[HIRING] Hiring Clients who want Gaming and Anime Related Video editor or Thumbnai...",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-09T11:05:12+00:00",
+   "snippet": "",
+   "found": "2026-12-09T16:06:52+00:00",
+   "matched": "looking for a video editor",
+   "author": "Key-Leek8867",
+   "also": [
+    {
+     "community": "r/VideoEditingRequests",
+     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1ygm35n/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1yghtx2/",
+   "platform": "Reddit",
+   "title": "[HIRING] Looking for a Long-Form Anime YouTube Video Editor (Budget: $50\u2013$100)",
+   "community": "r/VideoEditors_forhire",
+   "group": "F5Bot",
+   "posted": "2026-12-09T05:04:11+00:00",
+   "snippet": "",
+   "found": "2026-12-09T16:06:52+00:00",
+   "matched": "need a video editor",
+   "author": "Beginning_Series4412"
+  },
   {
    "link": "https://www.reddit.com/r/CreatorServices/comments/1ygbani/",
    "platform": "Reddit",
@@ -7063,60 +7115,6 @@
    "found": "2026-10-23T21:56:29+00:00",
    "matched": "looking for a video editor",
    "author": "Rashidul4"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xdiay8/looking_for_audio_editor_for_yt_shorts_channels/",
-   "platform": "Reddit",
-   "title": "Looking for audio editor for YT Shorts channel(s)",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-23T16:09:40+00:00",
-   "snippet": "Looking for an editor that would strictly edit the audio of raw voiceover according to a script along with adding sfx where needed this is the channel: https://www.youtube.com/@ReelerReads No video ever exceeds 1 minute in length submitted by /u/Fantastic_Ebb_3794 [link] [comments]",
-   "found": "2026-10-23T21:56:29+00:00",
-   "matched": "looking for a video editor",
-   "author": "Fantastic_Ebb_3794"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xdi59u/hiring_shortform_video_editor_10_per_short/",
-   "platform": "Reddit",
-   "title": "[HIRING] Short-Form Video Editor | $10 per Short | Long-Term Work | Gaming Niche",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-23T16:03:52+00:00",
-   "snippet": "\ud83d\udcb0 Budget & Payment $10 per completed short (Can be increased after working together for a while) Target pace: 1 short every other day Consistent, long-term work Paid on delivery \ud83c\udfac Requirements MANDATORY: Past work in gaming niche Strong experience editing YouTube Shorts, TikToks, or similar short-fo...",
-   "found": "2026-10-23T21:56:29+00:00",
-   "matched": "looking for a video editor",
-   "author": "External-General9643"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xdhxia/looking_for_a_minecraft_youtube_video_editor/",
-   "platform": "Reddit",
-   "title": "Looking for a minecraft youtube video editor",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-23T15:56:45+00:00",
-   "snippet": "Looking for a Minecraft YouTube Video Editor \u2014 Disarray SMP Yo! I'm a Minecraft YouTuber working on a scripted SMP series called Disarray SMP , inspired by cinematic, story-driven Minecraft SMP videos. I'm looking for a beginner or aspiring editor who wants to gain experience and build their portfol...",
-   "found": "2026-10-23T21:56:29+00:00",
-   "matched": "need a video editor",
-   "author": "Vitasgamlet",
-   "also": [
-    {
-     "community": "r/CreatorServices",
-     "link": "https://www.reddit.com/r/CreatorServices/comments/1xdhz63/looking_for_a_minecraft_youtube_video_editor/"
-    },
-    {
-     "community": "r/CreatorServices",
-     "link": "https://www.reddit.com/r/CreatorServices/comments/1xdi4m5/looking_for_a_minecraft_youtube_video_editor/"
-    },
-    {
-     "community": "r/FindVideoEditors",
-     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xdi1k6/looking_for_a_minecraft_youtube_video_editor/"
-    },
-    {
-     "community": "r/SmallYoutubers",
-     "link": "https://www.reddit.com/r/SmallYoutubers/comments/1xdi92j/looking_for_a_minecraft_youtube_video_editor/"
-    }
-   ]
   }
  ]
 }
