@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:06:52+00:00",
+ "updated": "2026-12-10T06:36:53+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,33 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 6,
-   "posts": 8,
+   "emails": 3,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 3
+  "duplicates_merged": 1
  },
- "cursor": 50,
+ "cursor": 57,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1ygx6ry/",
+   "platform": "Reddit",
+   "title": "need a video editor for our firm",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-09T20:32:14+00:00",
+   "snippet": "",
+   "found": "2026-12-10T06:36:53+00:00",
+   "matched": "need a video editor",
+   "author": "Big_Form_1156",
+   "also": [
+    {
+     "community": "r/videoeditingindia",
+     "link": "https://www.reddit.com/r/videoeditingindia/comments/1ygx71h/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1ygotqn/",
    "platform": "Reddit",
@@ -7103,18 +7121,6 @@
      "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1xe2zm5/"
     }
    ]
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xdk8kr/looking_for_freelance_video_editing_work/",
-   "platform": "Reddit",
-   "title": "Looking for Freelance Video Editing Work | Short-Form & YouTube Videos",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-23T17:21:58+00:00",
-   "snippet": "I'm a video editor looking for freelance opportunities and remote work. I can help with: Instagram Reels, TikTok & YouTube Shorts Talking-head videos YouTube video editing Captions, clean cuts, transitions, and basic color grading I use DaVinci Resolve and I'm open to working with creators, business...",
-   "found": "2026-10-23T21:56:29+00:00",
-   "matched": "looking for a video editor",
-   "author": "Rashidul4"
   }
  ]
 }
