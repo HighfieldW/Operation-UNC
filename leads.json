@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-12T23:49:38+00:00",
+ "updated": "2026-12-13T12:24:17+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
-   "emails": 11,
-   "posts": 17,
+   "emails": 1,
+   "posts": 0,
    "error": ""
   },
-  "duplicates_merged": 6
+  "duplicates_merged": 0
  },
- "cursor": 83,
+ "cursor": 89,
  "stuck": 0,
  "leads": [
   {
@@ -725,28 +725,6 @@
    "author": "ContractOdd3920"
   },
   {
-   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yde1l9/",
-   "platform": "Reddit",
-   "title": "Looking for a video editor",
-   "community": "r/YouTubeEditorsForHire",
-   "group": "F5Bot",
-   "posted": "2026-12-05T09:48:35+00:00",
-   "snippet": "",
-   "found": "2026-12-05T16:11:07+00:00",
-   "matched": "looking for a video editor",
-   "author": "No_Bad6208",
-   "also": [
-    {
-     "community": "r/VideoEditingConnect",
-     "link": "https://www.reddit.com/r/VideoEditingConnect/comments/1yde1vd/"
-    },
-    {
-     "community": "r/VideoEditingJobs",
-     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yhn1lu/"
-    }
-   ]
-  },
-  {
    "link": "https://www.reddit.com/r/VideoEditing/comments/1yddztd/",
    "platform": "Reddit",
    "title": "Need a video editor",
@@ -765,6 +743,28 @@
     {
      "community": "r/YouTubeEditorsForHire",
      "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yde0i1/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yde1l9/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor",
+   "community": "r/YouTubeEditorsForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-05T09:48:35+00:00",
+   "snippet": "",
+   "found": "2026-12-05T16:11:07+00:00",
+   "matched": "looking for a video editor",
+   "author": "No_Bad6208",
+   "also": [
+    {
+     "community": "r/VideoEditingConnect",
+     "link": "https://www.reddit.com/r/VideoEditingConnect/comments/1yde1vd/"
+    },
+    {
+     "community": "r/VideoEditingJobs",
+     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yhn1lu/"
     }
    ]
   },
@@ -3557,18 +3557,6 @@
    ]
   },
   {
-   "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1xpxdtq/",
-   "platform": "Reddit",
-   "title": "Looking for a Video Editor",
-   "community": "r/VideoEditor_forhire",
-   "group": "F5Bot",
-   "posted": "2026-11-07T06:26:43+00:00",
-   "snippet": "",
-   "found": "2026-11-07T09:45:19+00:00",
-   "matched": "looking for a video editor",
-   "author": "9c4o51"
-  },
-  {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1xpyjk4/",
    "platform": "Reddit",
    "title": "Need a video editor",
@@ -3579,6 +3567,18 @@
    "found": "2026-11-07T09:45:19+00:00",
    "matched": "looking for a video editor",
    "author": "whatif0is0"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1xpxdtq/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor",
+   "community": "r/VideoEditor_forhire",
+   "group": "F5Bot",
+   "posted": "2026-11-07T06:26:43+00:00",
+   "snippet": "",
+   "found": "2026-11-07T09:45:19+00:00",
+   "matched": "looking for a video editor",
+   "author": "9c4o51"
   },
   {
    "link": "https://www.reddit.com/r/FreelanceIndia/comments/1xpxhi2/",
