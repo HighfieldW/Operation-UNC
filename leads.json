@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:12:38+00:00",
+ "updated": "2026-12-14T22:04:36+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,13 +11,13 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 8,
-   "posts": 15,
+   "emails": 0,
+   "posts": 0,
    "error": ""
   },
-  "duplicates_merged": 1
+  "duplicates_merged": 0
  },
- "cursor": 3,
+ "cursor": 10,
  "stuck": 0,
  "leads": [
   {
@@ -851,28 +851,6 @@
    "author": "ContractOdd3920"
   },
   {
-   "link": "https://www.reddit.com/r/VideoEditing/comments/1yddztd/",
-   "platform": "Reddit",
-   "title": "Need a video editor",
-   "community": "r/VideoEditing",
-   "group": "F5Bot",
-   "posted": "2026-12-05T09:48:35+00:00",
-   "snippet": "",
-   "found": "2026-12-05T16:11:07+00:00",
-   "matched": "looking for a video editor",
-   "author": "No_Bad6208",
-   "also": [
-    {
-     "community": "r/HireAnEditor",
-     "link": "https://www.reddit.com/r/HireAnEditor/comments/1yde0ay/"
-    },
-    {
-     "community": "r/YouTubeEditorsForHire",
-     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yde0i1/"
-    }
-   ]
-  },
-  {
    "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yde1l9/",
    "platform": "Reddit",
    "title": "Looking for a video editor",
@@ -891,6 +869,28 @@
     {
      "community": "r/VideoEditingJobs",
      "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yhn1lu/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditing/comments/1yddztd/",
+   "platform": "Reddit",
+   "title": "Need a video editor",
+   "community": "r/VideoEditing",
+   "group": "F5Bot",
+   "posted": "2026-12-05T09:48:35+00:00",
+   "snippet": "",
+   "found": "2026-12-05T16:11:07+00:00",
+   "matched": "looking for a video editor",
+   "author": "No_Bad6208",
+   "also": [
+    {
+     "community": "r/HireAnEditor",
+     "link": "https://www.reddit.com/r/HireAnEditor/comments/1yde0ay/"
+    },
+    {
+     "community": "r/YouTubeEditorsForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yde0i1/"
     }
    ]
   },
@@ -3683,18 +3683,6 @@
    ]
   },
   {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xpyjk4/",
-   "platform": "Reddit",
-   "title": "Need a video editor",
-   "community": "r/HireAnEditor",
-   "group": "F5Bot",
-   "posted": "2026-11-07T06:26:43+00:00",
-   "snippet": "",
-   "found": "2026-11-07T09:45:19+00:00",
-   "matched": "looking for a video editor",
-   "author": "whatif0is0"
-  },
-  {
    "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1xpxdtq/",
    "platform": "Reddit",
    "title": "Looking for a Video Editor",
@@ -3705,6 +3693,18 @@
    "found": "2026-11-07T09:45:19+00:00",
    "matched": "looking for a video editor",
    "author": "9c4o51"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xpyjk4/",
+   "platform": "Reddit",
+   "title": "Need a video editor",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-11-07T06:26:43+00:00",
+   "snippet": "",
+   "found": "2026-11-07T09:45:19+00:00",
+   "matched": "looking for a video editor",
+   "author": "whatif0is0"
   },
   {
    "link": "https://www.reddit.com/r/FreelanceIndia/comments/1xpxhi2/",
@@ -6641,6 +6641,18 @@
    "author": "TheHedgeNerd"
   },
   {
+   "link": "https://www.reddit.com/r/u_Competitive-Age-4023/comments/1xfsiwp/",
+   "platform": "Reddit",
+   "title": "Need editor",
+   "community": "u/Competitive-Age-4023",
+   "group": "F5Bot",
+   "posted": "2026-10-26T11:22:20+00:00",
+   "snippet": "",
+   "found": "2026-10-26T16:39:18+00:00",
+   "matched": "need a video editor",
+   "author": "Competitive-Age-4023"
+  },
+  {
    "link": "https://www.reddit.com/r/Globalclientfinding/comments/1xfry34/",
    "platform": "Reddit",
    "title": "Need a Video Editor for Your Business or Brand?",
@@ -6657,18 +6669,6 @@
      "link": "https://www.reddit.com/r/smallbusinessowner/comments/1xfrygz/"
     }
    ]
-  },
-  {
-   "link": "https://www.reddit.com/r/u_Competitive-Age-4023/comments/1xfsiwp/",
-   "platform": "Reddit",
-   "title": "Need editor",
-   "community": "u/Competitive-Age-4023",
-   "group": "F5Bot",
-   "posted": "2026-10-26T11:22:20+00:00",
-   "snippet": "",
-   "found": "2026-10-26T16:39:18+00:00",
-   "matched": "need a video editor",
-   "author": "Competitive-Age-4023"
   },
   {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1xfqvwr/title_looking_for_a_beginner_video_editor_1_per/",
