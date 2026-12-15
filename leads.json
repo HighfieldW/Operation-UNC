@@ -1,25 +1,141 @@
 {
- "updated": "2026-12-14T22:04:36+00:00",
+ "updated": "2026-12-15T16:30:15+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
-   "emails": 0,
-   "posts": 0,
+   "emails": 6,
+   "posts": 19,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 7
  },
- "cursor": 10,
+ "cursor": 16,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/ECAdvice/comments/1ylhblx/",
+   "platform": "Reddit",
+   "title": "LOOKING FOR A VIDEO EDITOR / ANIMATOR / CREATIVE FOR CONRAD CHALLENGE 2027 (7 jan ...",
+   "community": "r/ECAdvice",
+   "group": "F5Bot",
+   "posted": "2026-12-15T16:18:14+00:00",
+   "snippet": "",
+   "found": "2026-12-15T16:30:15+00:00",
+   "matched": "looking for a video editor",
+   "author": "Azerazz"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1ylev7l/",
+   "platform": "Reddit",
+   "title": "Anyone looking for a video editor??",
+   "community": "r/VideoEditors_forhire",
+   "group": "F5Bot",
+   "posted": "2026-12-15T14:15:10+00:00",
+   "snippet": "",
+   "found": "2026-12-15T16:30:15+00:00",
+   "matched": "looking for a video editor",
+   "author": "BornWeeber"
+  },
+  {
+   "link": "https://www.reddit.com/r/videoeditingindia/comments/1ylgdkg/",
+   "platform": "Reddit",
+   "title": "[Hiring] Video Editor for Devotional Videos, Pay Per Video",
+   "community": "r/videoeditingindia",
+   "group": "F5Bot",
+   "posted": "2026-12-15T14:15:10+00:00",
+   "snippet": "",
+   "found": "2026-12-15T16:30:15+00:00",
+   "matched": "looking for a video editor",
+   "author": "goldenskull01"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1yla6h4/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor for a New Tech YouTube Channel | Long-Term Collaboration",
+   "community": "r/VideoEditors_forhire",
+   "group": "F5Bot",
+   "posted": "2026-12-15T09:09:12+00:00",
+   "snippet": "",
+   "found": "2026-12-15T16:30:15+00:00",
+   "matched": "looking for a video editor",
+   "author": "only_Solution4443"
+  },
+  {
+   "link": "https://www.reddit.com/r/videoeditingindia/comments/1yla1ex/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor",
+   "community": "r/videoeditingindia",
+   "group": "F5Bot",
+   "posted": "2026-12-15T07:06:14+00:00",
+   "snippet": "",
+   "found": "2026-12-15T16:30:15+00:00",
+   "matched": "looking for a video editor",
+   "author": "Extra_Volume_5083",
+   "also": [
+    {
+     "community": "r/YouTubeEditorsForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yla1w2/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/youtubeindia/comments/1yl1e1z/",
+   "platform": "Reddit",
+   "title": "Looking for WWE YouTubers Who Need a Video Editor..",
+   "community": "r/youtubeindia",
+   "group": "F5Bot",
+   "posted": "2026-12-15T01:31:10+00:00",
+   "snippet": "",
+   "found": "2026-12-15T16:30:15+00:00",
+   "matched": "need a video editor",
+   "author": "Scared-Willow-400",
+   "also": [
+    {
+     "community": "r/FreelanceIndia",
+     "link": "https://www.reddit.com/r/FreelanceIndia/comments/1yl1fjy/"
+    },
+    {
+     "community": "r/VideoEditors_forhire",
+     "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1yl1fp2/"
+    },
+    {
+     "community": "r/FindVideoEditors",
+     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1yl1fxn/"
+    },
+    {
+     "community": "r/YouTubeEditorForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1yl1gnz/"
+    },
+    {
+     "community": "r/prowrestling",
+     "link": "https://www.reddit.com/r/prowrestling/comments/1yl1jv0/"
+    },
+    {
+     "community": "r/SmallYoutubers",
+     "link": "https://www.reddit.com/r/SmallYoutubers/comments/1yl1ksh/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/prowrestling/comments/1yl1hpp/",
+   "platform": "Reddit",
+   "title": "Looking for WWE YouTubers Who Need a Video Editor edi",
+   "community": "r/prowrestling",
+   "group": "F5Bot",
+   "posted": "2026-12-15T01:31:10+00:00",
+   "snippet": "",
+   "found": "2026-12-15T16:30:15+00:00",
+   "matched": "need a video editor",
+   "author": "Scared-Willow-400"
+  },
   {
    "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yk88if/",
    "platform": "Reddit",
@@ -7053,100 +7169,6 @@
    "found": "2026-10-25T13:02:20+00:00",
    "matched": "hiring a video editor",
    "author": "Fit4LifeStore"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xew8ct/",
-   "platform": "Reddit",
-   "title": "Need a video editor asap",
-   "community": "r/FindVideoEditors",
-   "group": "F5Bot",
-   "posted": "2026-10-25T08:05:12+00:00",
-   "snippet": "",
-   "found": "2026-10-25T13:02:20+00:00",
-   "matched": "hiring a video editor",
-   "author": "Smixle1"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1xevbgy/",
-   "platform": "Reddit",
-   "title": "Need a video editor for your Reels? DM me \ud83c\udfac",
-   "community": "r/VideoEditors_forhire",
-   "group": "F5Bot",
-   "posted": "2026-10-25T08:05:12+00:00",
-   "snippet": "",
-   "found": "2026-10-25T13:02:20+00:00",
-   "matched": "hiring a video editor",
-   "author": "Fluid_Confection_101"
-  },
-  {
-   "link": "https://www.reddit.com/r/u_Samar__Mo/comments/1xeh4p9/",
-   "platform": "Reddit",
-   "title": "Every cut, caption, and sound effect has a purpose.\ud83d\udce9 Need a video editor? DM me, a...",
-   "community": "u/Samar__Mo",
-   "group": "F5Bot",
-   "posted": "2026-10-24T21:14:09+00:00",
-   "snippet": "",
-   "found": "2026-10-24T22:59:19+00:00",
-   "matched": "need a video editor",
-   "author": "Samar__Mo"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xeiv90/",
-   "platform": "Reddit",
-   "title": "Hiring a Video Editor \u2013 Long-Term Work",
-   "community": "r/HireAnEditor",
-   "group": "F5Bot",
-   "posted": "2026-10-24T21:14:09+00:00",
-   "snippet": "",
-   "found": "2026-10-24T22:59:19+00:00",
-   "matched": "need a video editor",
-   "author": "OkPreparation3866",
-   "also": [
-    {
-     "community": "r/FindVideoEditors",
-     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xeivoe/"
-    },
-    {
-     "community": "r/videoeditingindia",
-     "link": "https://www.reddit.com/r/videoeditingindia/comments/1xeivwr/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xeg6mq/hiring_video_editors/",
-   "platform": "Reddit",
-   "title": "Hiring Video editors",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-24T18:34:07+00:00",
-   "snippet": "I need a stickman-style video editor for videos lasting 10 to 15 minutes. If I am satisfied with the first video, I will offer a contract for six videos a month for a year submitted by /u/Otherwise-Bar828 [link] [comments]",
-   "found": "2026-10-25T23:04:50+00:00",
-   "matched": "looking for a video editor",
-   "author": "Otherwise-Bar828"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditing/comments/1xeem8s/",
-   "platform": "Reddit",
-   "title": "I need a video editor",
-   "community": "r/VideoEditing",
-   "group": "F5Bot",
-   "posted": "2026-10-24T17:47:13+00:00",
-   "snippet": "",
-   "found": "2026-10-24T17:57:16+00:00",
-   "matched": "looking for a video editor",
-   "author": "Mad_Detective"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xebyvy/",
-   "platform": "Reddit",
-   "title": "[Hiring] Wedding Video Editor for Haldi, Sangeet & Wedding (Multi-Cam Footage)",
-   "community": "r/HireAnEditor",
-   "group": "F5Bot",
-   "posted": "2026-10-24T17:47:13+00:00",
-   "snippet": "",
-   "found": "2026-10-24T17:57:16+00:00",
-   "matched": "looking for a video editor",
-   "author": "liahs1"
   }
  ]
 }
