@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:30:15+00:00",
+ "updated": "2026-12-16T07:54:15+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 6,
@@ -11,15 +11,33 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 6,
-   "posts": 19,
+   "emails": 3,
+   "posts": 4,
    "error": ""
   },
-  "duplicates_merged": 7
+  "duplicates_merged": 1
  },
- "cursor": 16,
+ "cursor": 22,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1ylzguy/",
+   "platform": "Reddit",
+   "title": "Looking for content creators who need a video editor | Open to working together",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-16T04:11:10+00:00",
+   "snippet": "",
+   "found": "2026-12-16T07:54:15+00:00",
+   "matched": "need a video editor",
+   "author": "editor_ash17",
+   "also": [
+    {
+     "community": "r/VideoEditor_forhire",
+     "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1ylzrau/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/ECAdvice/comments/1ylhblx/",
    "platform": "Reddit",
@@ -7157,18 +7175,6 @@
    "found": "2026-10-25T23:04:50+00:00",
    "matched": "looking for a video editor",
    "author": "Timely_Crab3072"
-  },
-  {
-   "link": "https://www.reddit.com/r/nairobitechies/comments/1xeujs8/",
-   "platform": "Reddit",
-   "title": "Hiring a video Editor",
-   "community": "r/nairobitechies",
-   "group": "F5Bot",
-   "posted": "2026-10-25T08:05:12+00:00",
-   "snippet": "",
-   "found": "2026-10-25T13:02:20+00:00",
-   "matched": "hiring a video editor",
-   "author": "Fit4LifeStore"
   }
  ]
 }
