@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:35:46+00:00",
+ "updated": "2026-12-17T23:25:44+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,13 +11,13 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 5,
+   "emails": 0,
+   "posts": 0,
    "error": ""
   },
-  "duplicates_merged": 2
+  "duplicates_merged": 0
  },
- "cursor": 55,
+ "cursor": 62,
  "stuck": 0,
  "leads": [
   {
