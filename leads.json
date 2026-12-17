@@ -1,25 +1,79 @@
 {
- "updated": "2026-12-16T18:43:49+00:00",
+ "updated": "2026-12-17T00:47:15+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
-   "emails": 3,
-   "posts": 4,
+   "emails": 2,
+   "posts": 10,
    "error": ""
   },
-  "duplicates_merged": 2
+  "duplicates_merged": 1
  },
- "cursor": 29,
+ "cursor": 35,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1ymlksf/",
+   "platform": "Reddit",
+   "title": "[HIRING] Italian Video Editor Needed \u2013 $20 Per Video (2 Videos Per Month)",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-16T23:41:12+00:00",
+   "snippet": "",
+   "found": "2026-12-17T00:47:15+00:00",
+   "matched": "looking for a video editor",
+   "author": "Just_Competition4684",
+   "also": [
+    {
+     "community": "r/HireAnEditor",
+     "link": "https://www.reddit.com/r/HireAnEditor/comments/1ymlmw6/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1ymls6f/",
+   "platform": "Reddit",
+   "title": "[Hiring] Looking for a Minecraft YouTube Video Editor (\u00a350)",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-16T23:41:12+00:00",
+   "snippet": "",
+   "found": "2026-12-17T00:47:15+00:00",
+   "matched": "looking for a video editor",
+   "author": "Swampwastaken"
+  },
+  {
+   "link": "https://www.reddit.com/r/MinecraftARGs/comments/1ymly42/",
+   "platform": "Reddit",
+   "title": "[Hiring] Video Editor for Minecraft ARG Cover Video (\u00a350 Budget)",
+   "community": "r/MinecraftARGs",
+   "group": "F5Bot",
+   "posted": "2026-12-16T23:41:12+00:00",
+   "snippet": "",
+   "found": "2026-12-17T00:47:15+00:00",
+   "matched": "looking for a video editor",
+   "author": "Swampwastaken"
+  },
+  {
+   "link": "https://www.reddit.com/r/Visakhapatnam/comments/1ymi9q8/",
+   "platform": "Reddit",
+   "title": "Looking for video editor",
+   "community": "r/Visakhapatnam",
+   "group": "F5Bot",
+   "posted": "2026-12-16T21:29:27+00:00",
+   "snippet": "",
+   "found": "2026-12-17T00:47:15+00:00",
+   "matched": "looking for a video editor",
+   "author": "Dry_Yoghurt7453"
+  },
   {
    "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1ym8dbg/",
    "platform": "Reddit",
@@ -7129,60 +7183,6 @@
     {
      "community": "r/FindVideoEditors",
      "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xf36ih/looking_for_a_minecraft_shorts_youtube_editor/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xf2z2n/hiring_for_real_estate_and_b2b_talking_head/",
-   "platform": "Reddit",
-   "title": "Hiring for real estate and b2b talking head editors",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-25T13:54:32+00:00",
-   "snippet": "Hey everyone \ud83d\udc4b I run a video production agency pitching luxury real estate brokers and B2B creators. Leads, outbound client acquisition, and account management are handled entirely on my end\u2014I just need a passionate, reliable editor to handle the asset fulfillment. The Deal: \u2022 60/40 Profit Split in ...",
-   "found": "2026-10-25T23:04:50+00:00",
-   "matched": "looking for a video editor",
-   "author": "epicconsumed21"
-  },
-  {
-   "link": "https://www.reddit.com/r/u_Dizzy-Web-8305/comments/1xf05jy/",
-   "platform": "Reddit",
-   "title": "\ud83c\udfac Looking for YouTubers Who Need a Video Editor?",
-   "community": "u/Dizzy-Web-8305",
-   "group": "F5Bot",
-   "posted": "2026-10-25T13:41:10+00:00",
-   "snippet": "",
-   "found": "2026-10-25T17:29:19+00:00",
-   "matched": "need a video editor",
-   "author": "Dizzy-Web-8305"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xf0ia2/looking_for_a_video_editor_i_can_help/",
-   "platform": "Reddit",
-   "title": "\ud83c\udfac Looking for a Video Editor? I Can Help!",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-25T11:58:19+00:00",
-   "snippet": "submitted by /u/TheFinanceClub [link] [comments]",
-   "found": "2026-10-25T23:04:50+00:00",
-   "matched": "looking for a video editor",
-   "author": "TheFinanceClub"
-  },
-  {
-   "link": "https://www.reddit.com/r/sidehustleIndia/comments/1xewppd/",
-   "platform": "Reddit",
-   "title": "I need a video editor who knows how to make a reel get views",
-   "community": "r/sidehustleIndia",
-   "group": "F5Bot",
-   "posted": "2026-10-25T10:15:13+00:00",
-   "snippet": "",
-   "found": "2026-10-25T13:02:20+00:00",
-   "matched": "need a video editor",
-   "author": "Wooden-Wrongdoer1286",
-   "also": [
-    {
-     "community": "r/videoeditingindia",
-     "link": "https://www.reddit.com/r/videoeditingindia/comments/1xewpzl/"
     }
    ]
   }
