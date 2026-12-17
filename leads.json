@@ -1,25 +1,91 @@
 {
- "updated": "2026-12-17T06:57:05+00:00",
+ "updated": "2026-12-17T14:08:16+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 6,
+  "searches_failed": 7,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 6
+   "HTTP Error 404: Not Found": 7
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 1,
+   "emails": 4,
+   "posts": 10,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 1
  },
- "cursor": 41,
+ "cursor": 48,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yn036k/",
+   "platform": "Reddit",
+   "title": "Hiring Video editor",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-17T13:06:39+00:00",
+   "snippet": "",
+   "found": "2026-12-17T14:08:16+00:00",
+   "matched": "hiring a video editor",
+   "author": "MindYourLogicc"
+  },
+  {
+   "link": "https://www.reddit.com/r/CreatorServices/comments/1yn27d2/",
+   "platform": "Reddit",
+   "title": "[Hiring] Cinematic a video Editor",
+   "community": "r/CreatorServices",
+   "group": "F5Bot",
+   "posted": "2026-12-17T13:06:39+00:00",
+   "snippet": "",
+   "found": "2026-12-17T14:08:16+00:00",
+   "matched": "hiring a video editor",
+   "author": "Secure-Witness3305"
+  },
+  {
+   "link": "https://www.reddit.com/r/tamilyapping/comments/1ymxe3k/",
+   "platform": "Reddit",
+   "title": "Hiring a Video Editor",
+   "community": "r/tamilyapping",
+   "group": "F5Bot",
+   "posted": "2026-12-17T10:07:03+00:00",
+   "snippet": "",
+   "found": "2026-12-17T14:08:16+00:00",
+   "matched": "hiring a video editor",
+   "author": "MindYourLogicc",
+   "also": [
+    {
+     "community": "r/videoeditingindia",
+     "link": "https://www.reddit.com/r/videoeditingindia/comments/1ymxe6j/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1ymyv4j/",
+   "platform": "Reddit",
+   "title": "[HIRING] Content Creation / Video Editor for documentry style videos.",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-17T10:07:03+00:00",
+   "snippet": "",
+   "found": "2026-12-17T14:08:16+00:00",
+   "matched": "hiring a video editor",
+   "author": "The_IMMORTAL_50"
+  },
+  {
+   "link": "https://www.reddit.com/r/DeadSector/comments/1ymvan7/",
+   "platform": "Reddit",
+   "title": "We're hiring a video editor",
+   "community": "r/DeadSector",
+   "group": "F5Bot",
+   "posted": "2026-12-17T07:54:26+00:00",
+   "snippet": "",
+   "found": "2026-12-17T14:08:16+00:00",
+   "matched": "hiring a video editor",
+   "author": "DeadSectorGame"
+  },
   {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1ymlksf/",
    "platform": "Reddit",
@@ -7107,84 +7173,6 @@
    "found": "2026-10-25T23:04:50+00:00",
    "matched": "looking for a video editor",
    "author": "WorldOk2810"
-  },
-  {
-   "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1xfcfu7/",
-   "platform": "Reddit",
-   "title": "[HIRING] Arabic Video Editor Wanted \ud83c\udfac",
-   "community": "r/YouTubeEditorForHire",
-   "group": "F5Bot",
-   "posted": "2026-10-25T21:24:34+00:00",
-   "snippet": "",
-   "found": "2026-10-25T23:04:50+00:00",
-   "matched": "looking for a video editor",
-   "author": "Puzzleheaded_Fun3543",
-   "also": [
-    {
-     "community": "r/YouTubeEditorsForHire",
-     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1xfci4y/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xfbckw/looking_for_voluntary_editors/",
-   "platform": "Reddit",
-   "title": "Looking for voluntary editors",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-25T19:27:25+00:00",
-   "snippet": "Hello! I hope you dont mind me making this post but i am looking for a voluntary editor to edit my youtube videos as my laptop is broken. What i am looking for Someone who can edit at least 1 video every 2 weeks Someone who can create long form content (videos longer then 15 minutes) Someone who has...",
-   "found": "2026-10-26T03:54:55+00:00",
-   "matched": "looking for a video editor",
-   "author": "IGottaFart1"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xf75qb/looking_for_editor/",
-   "platform": "Reddit",
-   "title": "Looking for editor",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-25T16:41:59+00:00",
-   "snippet": "I'm looking for a reliable editor, I've some different projects in which I need 2-3 editors. Type ; Gaming and B roll styled editors Pay ($10-50) depends on the project Must be willing to do a sample (Unpaid). Send me a message in X (@bluemediaedits) No DM here, I'll respond in X only submitted by /...",
-   "found": "2026-10-25T23:04:50+00:00",
-   "matched": "looking for a video editor",
-   "author": "kokushibo7319"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xf3pq7/looking_for_a_minecraft_short_form_editor/",
-   "platform": "Reddit",
-   "title": "Looking for a Minecraft short form editor",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-25T14:24:58+00:00",
-   "snippet": "It\u2019s $5 CAD a short because I\u2019ll be giving you a bunch at once and they\u2019re extremely easy to make, I\u2019ve edited them myself in under 15 minutes each before I\u2019m really not looking for anything extremely special here, just subtitles, music and some small audio effects submitted by /u/Decent_River_5045 ...",
-   "found": "2026-10-25T23:04:50+00:00",
-   "matched": "looking for a video editor",
-   "author": "Decent_River_5045",
-   "also": [
-    {
-     "community": "r/FindVideoEditors",
-     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xf3pzb/looking_for_a_minecraft_short_form_editor/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xf36ed/looking_for_a_minecraft_shorts_youtube_editor/",
-   "platform": "Reddit",
-   "title": "Looking for a Minecraft shorts YouTube editor",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-25T14:02:43+00:00",
-   "snippet": "Pays per video, videos are very simple and short. You\u2019ll be given anywhere around 45-1:30 pieces of footage that needs to be edited Message me on discord: domino1211 submitted by /u/Decent_River_5045 [link] [comments]",
-   "found": "2026-10-25T23:04:50+00:00",
-   "matched": "looking for a video editor",
-   "author": "Decent_River_5045",
-   "also": [
-    {
-     "community": "r/FindVideoEditors",
-     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xf36ih/looking_for_a_minecraft_shorts_youtube_editor/"
-    }
-   ]
   }
  ]
 }
