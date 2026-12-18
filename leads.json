@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:35:13+00:00",
+ "updated": "2026-12-18T10:59:04+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 6,
@@ -11,15 +11,51 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 0,
-   "posts": 0,
+   "emails": 1,
+   "posts": 4,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 68,
+ "cursor": 74,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1ynlwqe/",
+   "platform": "Reddit",
+   "title": "does anyone need a video editor",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-18T05:52:57+00:00",
+   "snippet": "",
+   "found": "2026-12-18T10:59:04+00:00",
+   "matched": "need a video editor",
+   "author": "money_videoeditor"
+  },
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1ynlzcy/",
+   "platform": "Reddit",
+   "title": "anyone looking for an editor",
+   "community": "r/YouTubeEditorsForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-18T05:52:57+00:00",
+   "snippet": "",
+   "found": "2026-12-18T10:59:04+00:00",
+   "matched": "need a video editor",
+   "author": "money_videoeditor"
+  },
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1ynnwck/",
+   "platform": "Reddit",
+   "title": "If anyone needs a Long/Short form editor with 24 years of XP, I will work for FREE.",
+   "community": "r/YouTubeEditorForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-18T05:52:57+00:00",
+   "snippet": "",
+   "found": "2026-12-18T10:59:04+00:00",
+   "matched": "need a video editor",
+   "author": "Smokes91"
+  },
   {
    "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1yn45kw/",
    "platform": "Reddit",
@@ -7147,42 +7183,6 @@
    "found": "2026-10-26T16:39:18+00:00",
    "matched": "need a video editor",
    "author": "GooglyEye2"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1xfg0t8/",
-   "platform": "Reddit",
-   "title": "[Hiring] Looking for a video editor who can add stock footage, etc",
-   "community": "r/VideoEditors_forhire",
-   "group": "F5Bot",
-   "posted": "2026-10-26T00:42:10+00:00",
-   "snippet": "",
-   "found": "2026-10-26T03:54:55+00:00",
-   "matched": "looking for a video editor",
-   "author": "Working3202834"
-  },
-  {
-   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1xfhnyh/",
-   "platform": "Reddit",
-   "title": "Looking For an Editor Long Form 10-20 min",
-   "community": "r/YouTubeEditorsForHire",
-   "group": "F5Bot",
-   "posted": "2026-10-26T00:42:10+00:00",
-   "snippet": "",
-   "found": "2026-10-26T03:54:55+00:00",
-   "matched": "looking for a video editor",
-   "author": "Choice-Helicopter-92"
-  },
-  {
-   "link": "https://www.reddit.com/r/hiringpakistan/comments/1xfhxbl/",
-   "platform": "Reddit",
-   "title": "Looking for a part time video editor",
-   "community": "r/hiringpakistan",
-   "group": "F5Bot",
-   "posted": "2026-10-26T00:42:10+00:00",
-   "snippet": "",
-   "found": "2026-10-26T03:54:55+00:00",
-   "matched": "looking for a video editor",
-   "author": "Fried_Kachori"
   }
  ]
 }
