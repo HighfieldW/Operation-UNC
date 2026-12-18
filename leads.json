@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:42:37+00:00",
+ "updated": "2026-12-18T20:58:47+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,87 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 0,
+   "emails": 2,
+   "posts": 10,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 5
  },
- "cursor": 81,
+ "cursor": 88,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yo36gi/",
+   "platform": "Reddit",
+   "title": "\ud83c\udfac Need a Video Editor? I\u2019m Here to Help! I Edit YouTube Videos | YouTube Shorts | ...",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-18T20:54:11+00:00",
+   "snippet": "",
+   "found": "2026-12-18T20:58:47+00:00",
+   "matched": "need a video editor",
+   "author": "im_editor_samid"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1ynxk18/",
+   "platform": "Reddit",
+   "title": "Looking for content creators who need a video editor | Open to working together",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-18T17:03:24+00:00",
+   "snippet": "",
+   "found": "2026-12-18T20:58:47+00:00",
+   "matched": "need a video editor",
+   "author": "Editorash_17"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1ynz7sd/",
+   "platform": "Reddit",
+   "title": "Looking for people who need a video editor!",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-18T17:03:24+00:00",
+   "snippet": "",
+   "found": "2026-12-18T20:58:47+00:00",
+   "matched": "need a video editor",
+   "author": "Infinite_Thing_1237",
+   "also": [
+    {
+     "community": "r/VideoEditor_forhire",
+     "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1ynz8yt/"
+    },
+    {
+     "community": "r/YouTubeEditorForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1ynzb1d/"
+    },
+    {
+     "community": "r/HireAnEditor",
+     "link": "https://www.reddit.com/r/HireAnEditor/comments/1ynzblc/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1ynzcjd/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor? I'd love to help!",
+   "community": "r/YouTubeEditorsForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-18T17:03:24+00:00",
+   "snippet": "",
+   "found": "2026-12-18T20:58:47+00:00",
+   "matched": "need a video editor",
+   "author": "Infinite_Thing_1237",
+   "also": [
+    {
+     "community": "r/CreatorServices",
+     "link": "https://www.reddit.com/r/CreatorServices/comments/1ynzcup/"
+    },
+    {
+     "community": "r/VideoEditor_forhire",
+     "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1ynzgul/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1ynlwqe/",
    "platform": "Reddit",
@@ -7135,54 +7207,6 @@
    "found": "2026-10-26T09:54:46+00:00",
    "matched": "looking for a video editor",
    "author": "AdmirablePepper898"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xfm6ls/directordp_gucci_balmain_nike_adidas_looking_for/",
-   "platform": "Reddit",
-   "title": "Director/DP (Gucci, Balmain, Nike, Adidas) looking for an editor to cut reels from my archive",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-26T03:30:54+00:00",
-   "snippet": "i'm a director, dp and visual artist between bali and berlin, mostly shooting for fashion clients and lifestyle/sports around the world. i'm challenged though; as is i'm rarely psyched with the client final cut version. the footage is often great, so i want to make my own short director's cuts and s...",
-   "found": "2026-10-26T03:54:55+00:00",
-   "matched": "looking for a video editor",
-   "author": "viktormoon"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xfl57f/hiring_yt_video_editor_for_a_beamng_monster_truck/",
-   "platform": "Reddit",
-   "title": "Hiring YT Video Editor for a BeamNG monster truck channel",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-26T02:37:40+00:00",
-   "snippet": "Looking for a video editor to help a small, but fast growing, BeamNG monster truck channel (8.8k subs). Published videos are of 12 - 25 minutes of Monster Truck gameplay with humorous commentary and family friendly entertainment. The candidate I\u2019m looking for is someone who is passionate about deliv...",
-   "found": "2026-10-26T03:54:55+00:00",
-   "matched": "looking for a video editor",
-   "author": "AdmirablePepper898"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xfk96z/hiring_lushmc_needs_minecraft_shorts_creators_and/",
-   "platform": "Reddit",
-   "title": "[hiring] lushmc needs minecraft shorts creators and editors \u2014 $12/video + $1 per 1k views",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-26T01:53:51+00:00",
-   "snippet": "hey! i run lushmc, a minecraft network with raft survival live now. we're rebuilding it for lushmc reforged and developing a second gamemode, earth frontier, and i'm looking for people to help turn the actual gameplay and development progress into short-form videos. looking for: minecraft creators w...",
-   "found": "2026-10-26T03:54:55+00:00",
-   "matched": "looking for a video editor",
-   "author": "LushMCNetwork"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xfjvg1/looking_for_roblox_editor_beginner/",
-   "platform": "Reddit",
-   "title": "Looking for Roblox editor (beginner)",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-26T01:35:17+00:00",
-   "snippet": "Im lookin for someone long term potentially who can communicate with me i understand if you work a job and this is your part time I just need consistency and someone who can deliver on time I make battle grounds, sports , horror Roblox game videos as of right now I grew my Channel to 9k subs and loo...",
-   "found": "2026-10-26T16:39:18+00:00",
-   "matched": "need a video editor",
-   "author": "GooglyEye2"
   }
  ]
 }
