@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-19T16:43:08+00:00",
+ "updated": "2026-12-19T20:05:51+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 6,
+  "searches_failed": 7,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 6
+   "HTTP Error 404: Not Found": 7
   },
   "f5bot": {
    "configured": true,
-   "emails": 2,
-   "posts": 3,
+   "emails": 0,
+   "posts": 0,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 21,
+ "cursor": 28,
  "stuck": 0,
  "leads": [
   {
