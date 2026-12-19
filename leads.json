@@ -1,25 +1,37 @@
 {
- "updated": "2026-12-19T00:19:01+00:00",
+ "updated": "2026-12-19T05:58:35+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 6,
+  "searches_failed": 7,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 6
+   "HTTP Error 404: Not Found": 7
   },
   "f5bot": {
    "configured": true,
-   "emails": 0,
-   "posts": 0,
+   "emails": 2,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 1
  },
- "cursor": 1,
+ "cursor": 8,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/HiringYoutubeEditor/comments/1yo8t5a/",
+   "platform": "Reddit",
+   "title": "Looking for a YouTube Video Editor \u2013 World of Warcraft Content (Paid)",
+   "community": "r/HiringYoutubeEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-19T01:05:09+00:00",
+   "snippet": "",
+   "found": "2026-12-19T05:58:35+00:00",
+   "matched": "looking for a video editor",
+   "author": "Orthvader"
+  },
   {
    "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yo36gi/",
    "platform": "Reddit",
@@ -42,7 +54,13 @@
    "snippet": "",
    "found": "2026-12-18T20:58:47+00:00",
    "matched": "need a video editor",
-   "author": "Editorash_17"
+   "author": "Editorash_17",
+   "also": [
+    {
+     "community": "r/YouTubeEditorForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1yodf7j/"
+    }
+   ]
   },
   {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1ynz7sd/",
@@ -7189,18 +7207,6 @@
    "platform": "Reddit",
    "title": "Hiring YT editor for BeamNG monster truck channel",
    "community": "r/VideoEditingJobs",
-   "group": "F5Bot",
-   "posted": "2026-10-26T04:30:13+00:00",
-   "snippet": "",
-   "found": "2026-10-26T09:54:46+00:00",
-   "matched": "looking for a video editor",
-   "author": "AdmirablePepper898"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xflak5/",
-   "platform": "Reddit",
-   "title": "Hiring YT Video Editor for BeamNG Monster Truck Channel",
-   "community": "r/FindVideoEditors",
    "group": "F5Bot",
    "posted": "2026-10-26T04:30:13+00:00",
    "snippet": "",
