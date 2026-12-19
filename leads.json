@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-19T11:51:34+00:00",
+ "updated": "2026-12-19T16:43:08+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
-   "emails": 3,
-   "posts": 8,
+   "emails": 2,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 2
+  "duplicates_merged": 0
  },
- "cursor": 15,
+ "cursor": 21,
  "stuck": 0,
  "leads": [
   {
@@ -1393,18 +1393,6 @@
    "author": "ContractOdd3920"
   },
   {
-   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1ydd35p/",
-   "platform": "Reddit",
-   "title": "Hiring a video editor",
-   "community": "r/FreelanceIndia",
-   "group": "F5Bot",
-   "posted": "2026-12-05T09:48:35+00:00",
-   "snippet": "",
-   "found": "2026-12-05T16:11:07+00:00",
-   "matched": "looking for a video editor",
-   "author": "Responsible_Smile24"
-  },
-  {
    "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yde1l9/",
    "platform": "Reddit",
    "title": "Looking for a video editor",
@@ -1425,6 +1413,18 @@
      "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yhn1lu/"
     }
    ]
+  },
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1ydd35p/",
+   "platform": "Reddit",
+   "title": "Hiring a video editor",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-05T09:48:35+00:00",
+   "snippet": "",
+   "found": "2026-12-05T16:11:07+00:00",
+   "matched": "looking for a video editor",
+   "author": "Responsible_Smile24"
   },
   {
    "link": "https://www.reddit.com/r/VideoEditing/comments/1yddztd/",
