@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:42:33+00:00",
+ "updated": "2026-12-21T12:44:21+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -17,7 +17,7 @@
   },
   "duplicates_merged": 0
  },
- "cursor": 73,
+ "cursor": 80,
  "stuck": 0,
  "leads": [
   {
