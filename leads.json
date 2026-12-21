@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:44:21+00:00",
+ "updated": "2026-12-21T21:31:24+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,73 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 0,
-   "posts": 0,
+   "emails": 3,
+   "posts": 6,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 2
  },
- "cursor": 80,
+ "cursor": 87,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/SideHustlesIndia/comments/1yqgwlh/",
+   "platform": "Reddit",
+   "title": "Do you need a video editor",
+   "community": "r/SideHustlesIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-21T20:55:11+00:00",
+   "snippet": "",
+   "found": "2026-12-21T21:31:24+00:00",
+   "matched": "looking for a video editor",
+   "author": "not_a-engineer"
+  },
+  {
+   "link": "https://www.reddit.com/r/CreatorServices/comments/1yqep8m/",
+   "platform": "Reddit",
+   "title": "\ud83c\udfac Looking for a YouTube Video Editor",
+   "community": "r/CreatorServices",
+   "group": "F5Bot",
+   "posted": "2026-12-21T20:55:11+00:00",
+   "snippet": "",
+   "found": "2026-12-21T21:31:24+00:00",
+   "matched": "looking for a video editor",
+   "author": "Pleasant-Traffic-720"
+  },
+  {
+   "link": "https://www.reddit.com/r/videoeditingindia/comments/1yqb6hs/",
+   "platform": "Reddit",
+   "title": "need a video editor can pay 4k a month",
+   "community": "r/videoeditingindia",
+   "group": "F5Bot",
+   "posted": "2026-12-21T18:34:11+00:00",
+   "snippet": "",
+   "found": "2026-12-21T21:31:24+00:00",
+   "matched": "need a video editor",
+   "author": "Big_Form_1156"
+  },
+  {
+   "link": "https://www.reddit.com/r/Maharashtra/comments/1yqdq31/",
+   "platform": "Reddit",
+   "title": "Need a video editor on an urgent one time basis",
+   "community": "r/Maharashtra",
+   "group": "F5Bot",
+   "posted": "2026-12-21T18:34:11+00:00",
+   "snippet": "",
+   "found": "2026-12-21T21:31:24+00:00",
+   "matched": "need a video editor",
+   "author": "zoro371",
+   "also": [
+    {
+     "community": "r/VideoEditingJobs",
+     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yqdqrm/"
+    },
+    {
+     "community": "r/HireAnEditor",
+     "link": "https://www.reddit.com/r/HireAnEditor/comments/1yqdr0y/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/chennaihiring/comments/1ypeddz/",
    "platform": "Reddit",
@@ -7173,78 +7231,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "LUNA_WOLF_3"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1xfv3vg/",
-   "platform": "Reddit",
-   "title": "Need a Video Editor? I\u2019ve Got You!",
-   "community": "r/VideoEditors_forhire",
-   "group": "F5Bot",
-   "posted": "2026-10-26T14:17:12+00:00",
-   "snippet": "",
-   "found": "2026-10-26T16:39:18+00:00",
-   "matched": "need a video editor",
-   "author": "Equivalent_Common666",
-   "also": [
-    {
-     "community": "r/HireAnEditor",
-     "link": "https://www.reddit.com/r/HireAnEditor/comments/1xfv5px/"
-    },
-    {
-     "community": "r/FindVideoEditors",
-     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xfv664/"
-    },
-    {
-     "community": "r/VideoEditingJobs",
-     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1xfv6ih/"
-    },
-    {
-     "community": "r/ForHireFreelance",
-     "link": "https://www.reddit.com/r/ForHireFreelance/comments/1xfv6wv/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xfxi8u/hiring_fulltime_head_video_editor_south_florida/",
-   "platform": "Reddit",
-   "title": "[HIRING] Full-Time Head Video Editor | South Florida Preferred",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-26T13:55:47+00:00",
-   "snippet": "[HIRING] Full-Time Head Video Editor | South Florida Preferred We\u2019re looking for an experienced Head Video Editor to join a growing YouTube team! Requirements: * Strong YouTube storytelling and audience retention skills * Experience editing long-form vlogs and short-form content * Experience leading...",
-   "found": "2026-10-26T16:39:18+00:00",
-   "matched": "need a video editor",
-   "author": "Due_Obligation_2231"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xfxgaz/hiring_video_editors/",
-   "platform": "Reddit",
-   "title": "HIRING VIDEO EDITORS",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-26T13:53:35+00:00",
-   "snippet": "We\u2019re looking for editors to join our team long-term. Short-Form Editor Edit podcast clips for Instagram, TikTok, and YouTube. Long-Form + Trailer Editor Edit multi-cam podcast episodes and 60\u201390-second trailers. Requirements: Proficient in Premiere Pro Strong storytelling and attention to detail Ab...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "azriel666-"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xfxe4q/hiring_remote_video_editors_for_geo_layer_map/",
-   "platform": "Reddit",
-   "title": "[HIRING] Remote Video Editors for geo layer map animations",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-26T13:51:15+00:00",
-   "snippet": "[HIRING] Remote Video Editors for geo layer map animations We\u2019re expanding our production team and looking for experienced, high-volume video editors who treat editing as a profession - not a casual hobby. We care about your speed, technical execution, and story pacing. We do not care about degrees,...",
-   "found": "2026-10-26T16:39:18+00:00",
-   "matched": "need a video editor",
-   "author": "Grouchy_Natural_2177",
-   "also": [
-    {
-     "community": "r/VideoEditingRequests",
-     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xfxg3j/hiring_remote_video_editors_for_geo_layer_map/"
-    }
-   ]
   }
  ]
 }
