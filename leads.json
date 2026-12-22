@@ -1,25 +1,37 @@
 {
- "updated": "2026-12-22T03:07:18+00:00",
+ "updated": "2026-12-22T11:08:57+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 8,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 8
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 1,
+   "emails": 2,
+   "posts": 3,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 1,
+ "cursor": 9,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/editing/comments/1yqv4qf/",
+   "platform": "Reddit",
+   "title": "Need editor",
+   "community": "r/editing",
+   "group": "F5Bot",
+   "posted": "2026-12-22T10:23:09+00:00",
+   "snippet": "",
+   "found": "2026-12-22T11:08:57+00:00",
+   "matched": "looking for a video editor",
+   "author": "InterestingSet7719"
+  },
   {
    "link": "https://www.reddit.com/r/algeriatech/comments/1yql9kj/",
    "platform": "Reddit",
@@ -7219,18 +7231,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "Lunajr3000"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xgfw2e/looking_for_a_social_media_graphic_designer_and/",
-   "platform": "Reddit",
-   "title": "Looking for a social media graphic designer and video editor.",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-27T01:50:18+00:00",
-   "snippet": "Social Media Editor / Designer for Restaurant Accounts \u2013 $600USD/month, Full-Time, Remote We're a small social media agency managing Instagram and Facebook for 6 Mexican restaurants in Louisiana, USA. We're looking for one reliable person to run the content side long-term. What you'll do: - Edit sho...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "Ambitious-Crew9928"
   }
  ]
 }
