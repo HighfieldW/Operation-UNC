@@ -1,25 +1,49 @@
 {
- "updated": "2026-12-22T18:56:00+00:00",
+ "updated": "2026-12-22T23:44:19+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 6,
+  "searches_failed": 7,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 6
+   "HTTP Error 404: Not Found": 7
   },
   "f5bot": {
    "configured": true,
-   "emails": 4,
-   "posts": 9,
+   "emails": 1,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 1
+  "duplicates_merged": 0
  },
- "cursor": 15,
+ "cursor": 22,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/videoeditors_hiring/comments/1yr7535/",
+   "platform": "Reddit",
+   "title": "Hiring a video editor - revenue share per project, remote, US/EU clients",
+   "community": "r/videoeditors_hiring",
+   "group": "F5Bot",
+   "posted": "2026-12-22T20:12:10+00:00",
+   "snippet": "",
+   "found": "2026-12-22T23:44:19+00:00",
+   "matched": "hiring a video editor",
+   "author": "EveningPurpose1074"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yr8bip/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor for hunting and bird dog content (YouTube & Reels)",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-22T20:12:10+00:00",
+   "snippet": "",
+   "found": "2026-12-22T23:44:19+00:00",
+   "matched": "hiring a video editor",
+   "author": "TooMuchForMyself"
+  },
   {
    "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yr6bm2/",
    "platform": "Reddit",
@@ -7189,30 +7213,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "palwordtyeson"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xguyi4/hiring_looking_for_an_experienced_cs2_fragmovie/",
-   "platform": "Reddit",
-   "title": "[HIRING] Looking for an Experienced CS2 Fragmovie / Highlight Editor (Paid)",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-27T15:04:05+00:00",
-   "snippet": "Hey everyone! I'm looking for an experienced CS2 fragmovie editor for ongoing work on my YouTube channel. What I need: Quickly find the best CS2 highlights, insane plays, and top moments from recent professional matches. Create high-quality fragmovies synced to music, with clean transitions, effects...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "TheCraggyCS"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xgu4k6/hiring_creative_youtube_comedy_editor/",
-   "platform": "Reddit",
-   "title": "[HIRING] Creative YouTube Comedy Editor",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-27T14:31:40+00:00",
-   "snippet": "My channel is all over the place and that\u2019s how I like it . One video might be a comedy skit where I play multiple characters, the next could be a ridiculous Internet Weather report, a random adventure, or something completely absurd. I don\u2019t want a yes-man, and I definitely don\u2019t want someone who j...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "Mojo_Morningstar"
   }
  ]
 }
