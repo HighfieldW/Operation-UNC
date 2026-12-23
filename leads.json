@@ -1,25 +1,61 @@
 {
- "updated": "2026-12-22T23:44:19+00:00",
+ "updated": "2026-12-23T05:20:14+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 3,
+   "emails": 3,
+   "posts": 5,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 22,
+ "cursor": 28,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/hiringpakistan/comments/1yrj2g1/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor",
+   "community": "r/hiringpakistan",
+   "group": "F5Bot",
+   "posted": "2026-12-23T04:18:10+00:00",
+   "snippet": "",
+   "found": "2026-12-23T05:20:14+00:00",
+   "matched": "hiring a video editor",
+   "author": "EnvironmentalSwim849"
+  },
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yriy96/",
+   "platform": "Reddit",
+   "title": "In need of an editor to synchronise footage",
+   "community": "r/YouTubeEditorsForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-23T04:18:10+00:00",
+   "snippet": "",
+   "found": "2026-12-23T05:20:14+00:00",
+   "matched": "hiring a video editor",
+   "author": "theblueoneyt"
+  },
+  {
+   "link": "https://www.reddit.com/r/u_WillingPhilosophy466/comments/1yrewnq/",
+   "platform": "Reddit",
+   "title": "Are you looking for a video editor to edit your podcast content? I got you! Dm me\ud83d\udcbb...",
+   "community": "u/WillingPhilosophy466",
+   "group": "F5Bot",
+   "posted": "2026-12-22T23:56:09+00:00",
+   "snippet": "",
+   "found": "2026-12-23T05:20:14+00:00",
+   "matched": "looking for a video editor",
+   "author": "WillingPhilosophy466"
+  },
   {
    "link": "https://www.reddit.com/r/videoeditors_hiring/comments/1yr7535/",
    "platform": "Reddit",
@@ -7177,42 +7213,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "Mosthatedinstafronig"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xh58u4/hiring_longterm_shortform_video_editor_050125_per/",
-   "platform": "Reddit",
-   "title": "[HIRING] Long-Term Short-Form Video Editor | $0.50\u2013$1.25 Per Video | Simple Batch Editing",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-27T21:23:07+00:00",
-   "snippet": "I\u2019m looking for a reliable, long-term video editor to help with simple, fast, high-volume short-form video editing for TikTok, Instagram Reels, and YouTube Shorts. IMPORTANT: CapCut is REQUIRED. Please do not apply if you do not use CapCut. What the work involves: Simple, quick edits (nothing compli...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "crazyn3ss5"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xh3a59/hiring_intermediate_to_advanced_editors/",
-   "platform": "Reddit",
-   "title": "Hiring Intermediate to Advanced editors",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-27T20:08:52+00:00",
-   "snippet": "Hey guys, This could be a really good opportunity for any intermediate to advanced editors who have some free time and want to make some extra money on the side. The base pay is $8 per video. I know that might not sound like a lot at first glance, but there is honestly no limit to how many you can d...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "Necessary-Advisor-32"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xh2wj6/looking_for_a_long_form_gaming_youtube_editor/",
-   "platform": "Reddit",
-   "title": "looking for a long form gaming youtube editor",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-27T19:55:06+00:00",
-   "snippet": "howdy y'all, started a gaming and tcg youtube channel a few months ago and i'm looking for an editor to hopefully work with long term. my buddy recommended i ask here.. so here i am haha. i've tried hiring a few editors through fiverr but it's been pretty hit or miss. a lot of the edits feel generic...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "palwordtyeson"
   }
  ]
 }
