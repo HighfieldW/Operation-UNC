@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:09:21+00:00",
+ "updated": "2026-12-24T15:30:25+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,45 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 0,
+   "emails": 2,
+   "posts": 4,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 1
  },
- "cursor": 56,
+ "cursor": 63,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1ysk68t/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor to Build With (Long-Term)",
+   "community": "r/VideoEditors_forhire",
+   "group": "F5Bot",
+   "posted": "2026-12-24T14:02:09+00:00",
+   "snippet": "",
+   "found": "2026-12-24T15:30:25+00:00",
+   "matched": "looking for a video editor",
+   "author": "ShotbyPlatboy",
+   "also": [
+    {
+     "community": "r/HireAnEditor",
+     "link": "https://www.reddit.com/r/HireAnEditor/comments/1ysk85e/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1ysdxfo/",
+   "platform": "Reddit",
+   "title": "Hey! I saw your post about looking for a video editor. I'm an intermediate editor ...",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-24T07:31:08+00:00",
+   "snippet": "",
+   "found": "2026-12-24T15:30:25+00:00",
+   "matched": "looking for a video editor",
+   "author": "Legitimate-Host-458"
+  },
   {
    "link": "https://www.reddit.com/r/hiringpakistan/comments/1yrj2g1/",
    "platform": "Reddit",
@@ -7183,36 +7213,6 @@
      "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xh784c/"
     }
    ]
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xh93ch/two_creators_looking_for_an_editor_to_join_our/",
-   "platform": "Reddit",
-   "title": "Two creators looking for an editor to join our team",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-28T00:01:21+00:00",
-   "snippet": "Hey everyone, My friend and I live in Switzerland and run a YouTube channel where we film vlogging/exploring videos, documentary videos, and outdoor \"podcast\" talks about everyday life around the country. Lately we've been filming way more than we have time to edit. We already have several full vide...",
-   "found": "2026-10-28T04:45:53+00:00",
-   "matched": "looking for a video editor",
-   "author": "BiscottiWRLD",
-   "also": [
-    {
-     "community": "r/SmallYoutubers",
-     "link": "https://www.reddit.com/r/SmallYoutubers/comments/1xh96mp/two_creators_looking_for_an_editor_to_join_our/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xh7rjo/looking_for_a_real_human_editor/",
-   "platform": "Reddit",
-   "title": "Looking for a real human editor.",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-27T23:05:15+00:00",
-   "snippet": "I made a post about looking for an editor for long form gaming and a lot seem like bots or ai/ chat GPT check out my original post looking for a human editor with no BS. submitted by /u/Mosthatedinstafronig [link] [comments]",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "Mosthatedinstafronig"
   }
  ]
 }
