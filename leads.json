@@ -1,25 +1,49 @@
 {
- "updated": "2026-12-24T15:30:25+00:00",
+ "updated": "2026-12-24T21:08:16+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
    "emails": 2,
-   "posts": 4,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 1
+  "duplicates_merged": 0
  },
- "cursor": 63,
+ "cursor": 69,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/YouTubeCreators/comments/1ysqrop/",
+   "platform": "Reddit",
+   "title": "Did hiring a professional video editor made a difference in quality, views, results?",
+   "community": "r/YouTubeCreators",
+   "group": "F5Bot",
+   "posted": "2026-12-24T19:28:11+00:00",
+   "snippet": "",
+   "found": "2026-12-24T21:08:16+00:00",
+   "matched": "hiring a video editor",
+   "author": "Billel_Tlidjane"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditors/comments/1ysmhy1/",
+   "platform": "Reddit",
+   "title": "Looking for a video editor for storytelling founder pov reels (paid)",
+   "community": "r/VideoEditors",
+   "group": "F5Bot",
+   "posted": "2026-12-24T16:11:10+00:00",
+   "snippet": "",
+   "found": "2026-12-24T21:08:16+00:00",
+   "matched": "looking for a video editor",
+   "author": "Fabulous_Boot7793"
+  },
   {
    "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1ysk68t/",
    "platform": "Reddit",
@@ -7177,42 +7201,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "BiscottiWRLD"
-  },
-  {
-   "link": "https://www.reddit.com/r/EditingVideo/comments/1xh9etk/",
-   "platform": "Reddit",
-   "title": "Looking for creators who need a video editor",
-   "community": "r/EditingVideo",
-   "group": "F5Bot",
-   "posted": "2026-10-28T00:44:10+00:00",
-   "snippet": "",
-   "found": "2026-10-28T04:45:53+00:00",
-   "matched": "need a video editor",
-   "author": "ramoneditor",
-   "also": [
-    {
-     "community": "r/YouTubeEditorsForHire",
-     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1xhafw2/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xh77yb/",
-   "platform": "Reddit",
-   "title": "Need a video editor for UGC",
-   "community": "r/VideoEditingRequests",
-   "group": "F5Bot",
-   "posted": "2026-10-28T00:44:10+00:00",
-   "snippet": "",
-   "found": "2026-10-28T04:45:53+00:00",
-   "matched": "need a video editor",
-   "author": "harshchaube",
-   "also": [
-    {
-     "community": "r/FindVideoEditors",
-     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xh784c/"
-    }
-   ]
   }
  ]
 }
