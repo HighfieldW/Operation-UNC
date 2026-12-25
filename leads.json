@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:59:39+00:00",
+ "updated": "2026-12-25T17:11:22+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,69 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 2,
+   "emails": 3,
+   "posts": 6,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 1
  },
- "cursor": 83,
+ "cursor": 90,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yt8ilw/",
+   "platform": "Reddit",
+   "title": "(HIRING) Looking for a video editor who can create short form, vsls, reels, talkin...",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-25T12:59:09+00:00",
+   "snippet": "",
+   "found": "2026-12-25T17:11:22+00:00",
+   "matched": "need a video editor",
+   "author": "inf4mous_dex"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditors/comments/1yta9af/",
+   "platform": "Reddit",
+   "title": "Need a video editor for YouTube",
+   "community": "r/VideoEditors",
+   "group": "F5Bot",
+   "posted": "2026-12-25T12:59:09+00:00",
+   "snippet": "",
+   "found": "2026-12-25T17:11:22+00:00",
+   "matched": "need a video editor",
+   "author": "big_shlong_123"
+  },
+  {
+   "link": "https://www.reddit.com/r/punejobs/comments/1yt6m8m/",
+   "platform": "Reddit",
+   "title": "Hiring a video editor immediately",
+   "community": "r/punejobs",
+   "group": "F5Bot",
+   "posted": "2026-12-25T10:43:11+00:00",
+   "snippet": "",
+   "found": "2026-12-25T17:11:22+00:00",
+   "matched": "hiring a video editor",
+   "author": "Apprehensive-Lie5306",
+   "also": [
+    {
+     "community": "r/VideoEditingJobs",
+     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yt6met/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/videoeditingindia/comments/1yt7346/",
+   "platform": "Reddit",
+   "title": "Looking For a GTA 6 Video Editor",
+   "community": "r/videoeditingindia",
+   "group": "F5Bot",
+   "posted": "2026-12-25T10:43:11+00:00",
+   "snippet": "",
+   "found": "2026-12-25T17:11:22+00:00",
+   "matched": "hiring a video editor",
+   "author": "Careful-Coconut-5913"
+  },
   {
    "link": "https://www.reddit.com/r/videoeditingindia/comments/1yt4c5i/",
    "platform": "Reddit",
@@ -7153,54 +7207,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "CybroxFr"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1xhfym6/",
-   "platform": "Reddit",
-   "title": "We are hiring a video editor",
-   "community": "r/VideoEditor_forhire",
-   "group": "F5Bot",
-   "posted": "2026-10-28T07:51:11+00:00",
-   "snippet": "",
-   "found": "2026-10-28T11:07:05+00:00",
-   "matched": "hiring a video editor",
-   "author": "ComprehensiveTest842"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xhgdim/looking_for_clean_cinematic_head_talk_video_editor/",
-   "platform": "Reddit",
-   "title": "Looking for clean cinematic head talk video editor",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-28T06:14:12+00:00",
-   "snippet": "Hey there, i'm looking for an editor that can replicate \"sooweigoh\" editing style \u274cEditors that use the Edits App or any mobile app please don't contact me\u274c It will be 7 reels of 0:10 - 1:30 min max/week Budget: 2-3$ per reel If you use davinci resolve, i can help you copy my exact style so it's eas...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "Cryptisel"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xhg9we/looking_for_intermediate_editors/",
-   "platform": "Reddit",
-   "title": "Looking For Intermediate editors",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-28T06:08:01+00:00",
-   "snippet": "Hey guys, This could be a really good opportunity for any intermediate to advanced editors who have some free time and want to make some extra money on the side. The base pay is $8 per video. I know that might not sound like a lot at first glance, but there is honestly no limit to how many you can d...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "Necessary-Advisor-32"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xhfphw/who_needs_a_ugc_editor/",
-   "platform": "Reddit",
-   "title": "Who needs a UGC editor?",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-28T05:33:29+00:00",
-   "snippet": "I've edited over 100 meta ads so far and I am also well vested in creating realistic looking AI footages for brands. The thing is the person I've been working with pays me little to nothing and I cannot cope with this amount anymore. So if youre a brand looking for editor, or you're an agency lookin...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "Repulsive-Carob37"
   }
  ]
 }
