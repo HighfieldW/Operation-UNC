@@ -1,25 +1,37 @@
 {
- "updated": "2026-12-24T21:08:16+00:00",
+ "updated": "2026-12-25T02:14:28+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 6,
+  "searches_failed": 7,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 6
+   "HTTP Error 404: Not Found": 7
   },
   "f5bot": {
    "configured": true,
-   "emails": 2,
-   "posts": 3,
+   "emails": 1,
+   "posts": 2,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 69,
+ "cursor": 76,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1yswjp9/",
+   "platform": "Reddit",
+   "title": "[paid] looking for a video editor",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2026-12-25T00:07:09+00:00",
+   "snippet": "",
+   "found": "2026-12-25T02:14:28+00:00",
+   "matched": "looking for a video editor",
+   "author": "Rough_Peak7886"
+  },
   {
    "link": "https://www.reddit.com/r/YouTubeCreators/comments/1ysqrop/",
    "platform": "Reddit",
@@ -7189,18 +7201,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "Remote_Brief1149"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xha89h/two_creator_looking_for_an_editor_to_join_our_team/",
-   "platform": "Reddit",
-   "title": "Two creator looking for an editor to join our team",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-28T00:52:37+00:00",
-   "snippet": "Hey everyone, My friend and I live in Switzerland and run a YouTube channel where we film vlogging/exploring videos, documentary videos, and outdoor \"podcast\" talks about everyday life around the country. Lately we've been filming way more than we have time to edit. We already have several full vide...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "BiscottiWRLD"
   }
  ]
 }
