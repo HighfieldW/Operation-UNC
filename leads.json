@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:14:28+00:00",
+ "updated": "2026-12-25T09:59:39+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -17,9 +17,33 @@
   },
   "duplicates_merged": 0
  },
- "cursor": 76,
+ "cursor": 83,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/videoeditingindia/comments/1yt4c5i/",
+   "platform": "Reddit",
+   "title": "[HIRING] Youtube video editor for Anime/manga content",
+   "community": "r/videoeditingindia",
+   "group": "F5Bot",
+   "posted": "2026-12-25T08:08:11+00:00",
+   "snippet": "",
+   "found": "2026-12-25T09:59:39+00:00",
+   "matched": "looking for a video editor",
+   "author": "Monarch_of_Dragon"
+  },
+  {
+   "link": "https://www.reddit.com/r/CreatorServices/comments/1yt5fw8/",
+   "platform": "Reddit",
+   "title": "Looking for Editor for YouTube expansion for our business",
+   "community": "r/CreatorServices",
+   "group": "F5Bot",
+   "posted": "2026-12-25T08:08:11+00:00",
+   "snippet": "",
+   "found": "2026-12-25T09:59:39+00:00",
+   "matched": "looking for a video editor",
+   "author": "Tobu_Drone_Network"
+  },
   {
    "link": "https://www.reddit.com/r/FreelanceIndia/comments/1yswjp9/",
    "platform": "Reddit",
@@ -7177,30 +7201,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "Repulsive-Carob37"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xhe2mb/need_video_editing_services_we_can_help/",
-   "platform": "Reddit",
-   "title": "Need Video Editing Services? We Can Help!",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-28T04:00:40+00:00",
-   "snippet": "Hey! Are you still looking for a video editor? I can connect you with a team that handles video editing. What type of videos do you need edited, and what\u2019s your budget? Dm me +91 9001911294 submitted by /u/RENGOKUFLAMES_ [link] [comments]",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "RENGOKUFLAMES_"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xhdngi/looking_for_an_editor/",
-   "platform": "Reddit",
-   "title": "Looking for an editor",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-28T03:38:10+00:00",
-   "snippet": "Hey everyone! My regular editor is not responding to me anymore and last thing was a family emergency its been 4 months and i do not know what to do but if you could help me cut down a 30-minute gaming clip into a fast 7\u20138 minute video. I can link you another video so you can see the exact style I'm...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "Remote_Brief1149"
   }
  ]
 }
