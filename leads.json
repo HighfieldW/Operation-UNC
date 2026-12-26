@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:32:26+00:00",
+ "updated": "2026-12-26T16:04:46+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,37 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 0,
-   "posts": 0,
+   "emails": 2,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 2
  },
- "cursor": 17,
+ "cursor": 24,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/u_northline_studio_pk/comments/1ytz6l0/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor? Explore Your Options with Northline Studio!",
+   "community": "u/northline_studio_pk",
+   "group": "F5Bot",
+   "posted": "2026-12-26T14:17:10+00:00",
+   "snippet": "",
+   "found": "2026-12-26T16:04:46+00:00",
+   "matched": "looking for a video editor",
+   "author": "northline_studio_pk",
+   "also": [
+    {
+     "community": "r/VideoEditingJobs",
+     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1ytz74k/"
+    },
+    {
+     "community": "r/YouTubeEditorsForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1ytz7rl/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1yt8ilw/",
    "platform": "Reddit",
@@ -7195,18 +7217,6 @@
      "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1y61tyh/"
     }
    ]
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xhhwdc/hiring_looking_for_a_gaming_video_editor_from/",
-   "platform": "Reddit",
-   "title": "[Hiring] Looking for a Gaming Video Editor from india",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-28T07:52:39+00:00",
-   "snippet": "So, I am a VERY small minecraft content creator. I m currently looking for someone to edit my videos, as I do not have enough time to edit and post consistently. Since I am not making money off of my channel yet this will be coming from my own pocket and I cannot afford to pay much. I can afford 250...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "CybroxFr"
   }
  ]
 }
