@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:17:33+00:00",
+ "updated": "2026-12-27T19:28:55+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -12,14 +12,74 @@
   "f5bot": {
    "configured": true,
    "emails": 2,
-   "posts": 3,
+   "posts": 7,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 51,
+ "cursor": 58,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/videoeditingindia/comments/1yut9pu/",
+   "platform": "Reddit",
+   "title": "HIRING DOCUMENTARY-STYLE VIDEO EDITORS",
+   "community": "r/videoeditingindia",
+   "group": "F5Bot",
+   "posted": "2026-12-27T15:51:09+00:00",
+   "snippet": "",
+   "found": "2026-12-27T19:28:55+00:00",
+   "matched": "need a video editor",
+   "author": "EnvironmentalPin4445"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yutccc/",
+   "platform": "Reddit",
+   "title": "Looking for a documentary-style video editors",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-27T15:51:09+00:00",
+   "snippet": "",
+   "found": "2026-12-27T19:28:55+00:00",
+   "matched": "need a video editor",
+   "author": "EnvironmentalPin4445"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yutd1r/",
+   "platform": "Reddit",
+   "title": "looking for a documentary style video editors",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-27T15:51:09+00:00",
+   "snippet": "",
+   "found": "2026-12-27T19:28:55+00:00",
+   "matched": "need a video editor",
+   "author": "EnvironmentalPin4445"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yutcmh/",
+   "platform": "Reddit",
+   "title": "I'm looking for documentary-style video editors",
+   "community": "r/VideoEditingJobs",
+   "group": "F5Bot",
+   "posted": "2026-12-27T15:51:09+00:00",
+   "snippet": "",
+   "found": "2026-12-27T19:28:55+00:00",
+   "matched": "need a video editor",
+   "author": "EnvironmentalPin4445"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yuukj7/",
+   "platform": "Reddit",
+   "title": "Hiring editor",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-27T15:51:09+00:00",
+   "snippet": "",
+   "found": "2026-12-27T19:28:55+00:00",
+   "matched": "need a video editor",
+   "author": "anonymous190745"
+  },
   {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1yudbp6/",
    "platform": "Reddit",
@@ -7119,88 +7179,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "totallynotsuryaaea"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xhvthn/hiring_an_editor_for_1_tiktok_vid/",
-   "platform": "Reddit",
-   "title": "HIRING AN EDITOR FOR 1 TIKTOK VID",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-28T18:12:25+00:00",
-   "snippet": "Hello, I have (1) 5 min raw video I need edited to a 30-60 second video for TikTok for a bar I work at. The video is one of those where we throw drinks at our customer, and he guesses what it is. I want the beginning of the video to be quick shots of him getting splashed in the face to draw people i...",
-   "found": "2026-10-29T21:39:03+00:00",
-   "matched": "need a video editor",
-   "author": "Parking-Dish3751"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1xhuj4b/",
-   "platform": "Reddit",
-   "title": "[Hiting] - We are looking for a video editor",
-   "community": "r/VideoEditor_forhire",
-   "group": "F5Bot",
-   "posted": "2026-10-28T17:40:12+00:00",
-   "snippet": "",
-   "found": "2026-10-28T18:05:10+00:00",
-   "matched": "looking for a video editor",
-   "author": "darrenshan7"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xhrro8/hiring_video_editor_on_retainer_for_retro/",
-   "platform": "Reddit",
-   "title": "[Hiring] Video Editor on Retainer for Retro History/Edutainment Channel ($150/video)",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-28T15:48:53+00:00",
-   "snippet": "Hey everyone! I run a YouTube channel focused on \"edutainment\" and retro history\u2014diving into the technology, video games, commercials, pop culture and mysteries from the 1970s through the mid 2000s. I have a mountain of video ideas that I need to turn into actual videos, and that's where you come in...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "DougDimmadomed",
-   "also": [
-    {
-     "community": "r/CreatorServices",
-     "link": "https://www.reddit.com/r/CreatorServices/comments/1xmy7qu/hiring_video_editor_on_retainer_for_retro/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xhqesi/hiring_video_editor_for_bodycam_channel/",
-   "platform": "Reddit",
-   "title": "[Hiring] Video Editor for Bodycam Channel",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-28T14:59:45+00:00",
-   "snippet": "Looking for a video editor for a long-form bodycam YouTube channel. The main requirement is being able to closely replicate the editing style of the reference video . Reference style: https://drive.google.com/file/d/1TRUV8_U94yGzaGEA6g_NYFwjDCMxhW1U/view?usp=sharing Details: Video length: around 30 ...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "Independent_Put_2956",
-   "also": [
-    {
-     "community": "r/CreatorServices",
-     "link": "https://www.reddit.com/r/CreatorServices/comments/1xhqfg8/hiring_video_editor_for_bodycam_channel/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xhlwl1/",
-   "platform": "Reddit",
-   "title": "Looking for a Fitness Video Editor \ud83d\udcaa\ud83c\udfac",
-   "community": "r/HireAnEditor",
-   "group": "F5Bot",
-   "posted": "2026-10-28T13:52:13+00:00",
-   "snippet": "",
-   "found": "2026-10-28T18:05:10+00:00",
-   "matched": "looking for a video editor",
-   "author": "Intrepid_Cow_847",
-   "also": [
-    {
-     "community": "r/VideoEditors",
-     "link": "https://www.reddit.com/r/VideoEditors/comments/1xhlx63/"
-    },
-    {
-     "community": "r/VideoEditingRequests",
-     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xhlxba/looking_for_a_fitness_video_editor/"
-    }
-   ]
   }
  ]
 }
