@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:40:20+00:00",
+ "updated": "2026-12-27T00:25:56+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,27 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 0,
-   "posts": 0,
+   "emails": 1,
+   "posts": 1,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 31,
+ "cursor": 38,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1yu8zn5/",
+   "platform": "Reddit",
+   "title": "Hiring A Video Editor For Gaming Videos",
+   "community": "r/YouTubeEditorForHire",
+   "group": "F5Bot",
+   "posted": "2026-12-26T21:58:10+00:00",
+   "snippet": "",
+   "found": "2026-12-27T00:25:56+00:00",
+   "matched": "",
+   "author": "sukotimess"
+  },
   {
    "link": "https://www.reddit.com/r/u_northline_studio_pk/comments/1ytz6l0/",
    "platform": "Reddit",
@@ -7197,24 +7209,6 @@
     {
      "community": "r/forhire",
      "link": "https://www.reddit.com/r/forhire/comments/1xijj97/hiring_require_editors_from_india/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1xhjjz1/",
-   "platform": "Reddit",
-   "title": "[Hiring] Video Editor (Full-time contract, Remote)",
-   "community": "r/VideoEditor_forhire",
-   "group": "F5Bot",
-   "posted": "2026-10-28T10:54:12+00:00",
-   "snippet": "",
-   "found": "2026-10-28T11:07:05+00:00",
-   "matched": "need a video editor",
-   "author": "StressDifficult1122",
-   "also": [
-    {
-     "community": "r/VideoEditor_forhire",
-     "link": "https://www.reddit.com/r/VideoEditor_forhire/comments/1y61tyh/"
     }
    ]
   }
