@@ -1,25 +1,61 @@
 {
- "updated": "2026-12-27T00:25:56+00:00",
+ "updated": "2026-12-27T06:55:02+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
    "emails": 1,
-   "posts": 1,
+   "posts": 3,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 38,
+ "cursor": 44,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yudbp6/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor / Twitch Clipper",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-27T01:20:09+00:00",
+   "snippet": "",
+   "found": "2026-12-27T06:55:02+00:00",
+   "matched": "looking for a video editor",
+   "author": "Rough_Bit_8382"
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1yudch1/",
+   "platform": "Reddit",
+   "title": "[Hiring] Looking for a Video Editor / Twitch Clipper",
+   "community": "r/VideoEditors_forhire",
+   "group": "F5Bot",
+   "posted": "2026-12-27T01:20:09+00:00",
+   "snippet": "",
+   "found": "2026-12-27T06:55:02+00:00",
+   "matched": "looking for a video editor",
+   "author": "Rough_Bit_8382"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yuef6s/",
+   "platform": "Reddit",
+   "title": "Title: Anyone looking for a video editor?",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-27T01:20:09+00:00",
+   "snippet": "",
+   "found": "2026-12-27T06:55:02+00:00",
+   "matched": "looking for a video editor",
+   "author": "Worried_Surround2246"
+  },
   {
    "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1yu8zn5/",
    "platform": "Reddit",
@@ -7163,52 +7199,6 @@
     {
      "community": "r/VideoEditingRequests",
      "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xhlxba/looking_for_a_fitness_video_editor/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/northernireland/comments/1xhm1hi/",
-   "platform": "Reddit",
-   "title": "Looking for a video editor in NI for a small paid job",
-   "community": "r/northernireland",
-   "group": "F5Bot",
-   "posted": "2026-10-28T13:52:13+00:00",
-   "snippet": "",
-   "found": "2026-10-28T18:05:10+00:00",
-   "matched": "looking for a video editor",
-   "author": "jo_ranamo"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1xhokvg/",
-   "platform": "Reddit",
-   "title": "Looking for a video editor intern to edit food recipe reels.",
-   "community": "r/VideoEditingJobs",
-   "group": "F5Bot",
-   "posted": "2026-10-28T13:52:13+00:00",
-   "snippet": "",
-   "found": "2026-10-28T18:05:10+00:00",
-   "matched": "looking for a video editor",
-   "author": "Select-Account1173"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xhoflu/hiring_require_editors_from_india/",
-   "platform": "Reddit",
-   "title": "[Hiring] Require editors (from india)",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-28T13:43:03+00:00",
-   "snippet": "Specifically looking for editors who are experienced in running theme pages for brand (no-face instagram pages) To give you an example of what I'm looking for, checkout: @metromedia.house @attentioncompound Dm me with your portfolio to know more. (ONLY those reach out who have a very similar style o...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "LumpyEgg5114",
-   "also": [
-    {
-     "community": "r/HireAnEditor",
-     "link": "https://www.reddit.com/r/HireAnEditor/comments/1xhogio/hiring_require_editors_from_india/"
-    },
-    {
-     "community": "r/forhire",
-     "link": "https://www.reddit.com/r/forhire/comments/1xijj97/hiring_require_editors_from_india/"
     }
    ]
   }
