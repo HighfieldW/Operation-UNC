@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:28:55+00:00",
+ "updated": "2026-12-27T23:33:50+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -12,14 +12,44 @@
   "f5bot": {
    "configured": true,
    "emails": 2,
-   "posts": 7,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 1
  },
- "cursor": 58,
+ "cursor": 65,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/Algeriawork/comments/1yv39ql/",
+   "platform": "Reddit",
+   "title": "Looking for a good video editor",
+   "community": "r/Algeriawork",
+   "group": "F5Bot",
+   "posted": "2026-12-27T23:21:10+00:00",
+   "snippet": "",
+   "found": "2026-12-27T23:33:50+00:00",
+   "matched": "hire a video editor",
+   "author": "SatisfactionHot7350"
+  },
+  {
+   "link": "https://www.reddit.com/r/lookingtohire_blr/comments/1yuz98q/",
+   "platform": "Reddit",
+   "title": "Need a video editor/ Insta reels/ large format videos/ podcasts",
+   "community": "r/lookingtohire_blr",
+   "group": "F5Bot",
+   "posted": "2026-12-27T20:30:11+00:00",
+   "snippet": "",
+   "found": "2026-12-27T23:33:50+00:00",
+   "matched": "need a video editor",
+   "author": "TadpoleOriginal7267",
+   "also": [
+    {
+     "community": "r/bangalorejob",
+     "link": "https://www.reddit.com/r/bangalorejob/comments/1yuz9xf/"
+    }
+   ]
+  },
   {
    "link": "https://www.reddit.com/r/videoeditingindia/comments/1yut9pu/",
    "platform": "Reddit",
@@ -7155,30 +7185,6 @@
    "found": "2026-10-29T02:20:15+00:00",
    "matched": "looking for a video editor",
    "author": "graciearcher5"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xhw9d5/looking_for_all_editors_creatives_and_graphic/",
-   "platform": "Reddit",
-   "title": "Looking for all editors, creatives and graphic designers that is having problems with AI for a documentary",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-28T18:28:13+00:00",
-   "snippet": "submitted by /u/your_pro_Designer [link] [comments]",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "your_pro_Designer"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xhvymi/looking_for_a_editor_i_just_want_some_reels/",
-   "platform": "Reddit",
-   "title": "Looking for a editor i just want some reels edited i will pay 250 per reel",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-28T18:17:33+00:00",
-   "snippet": "submitted by /u/totallynotsuryaaea [link] [comments]",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "totallynotsuryaaea"
   }
  ]
 }
