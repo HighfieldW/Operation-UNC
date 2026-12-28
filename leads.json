@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:33:50+00:00",
+ "updated": "2026-12-28T05:23:39+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,27 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 2,
-   "posts": 3,
+   "emails": 1,
+   "posts": 1,
    "error": ""
   },
-  "duplicates_merged": 1
+  "duplicates_merged": 0
  },
- "cursor": 65,
+ "cursor": 72,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/SocialMedia_Jobs/comments/1yvav31/",
+   "platform": "Reddit",
+   "title": "[Hiring] Video Editor at RayEdits (Contract, Remote, Africa, Europe, North America)",
+   "community": "r/SocialMedia_Jobs",
+   "group": "F5Bot",
+   "posted": "2026-12-28T05:18:10+00:00",
+   "snippet": "",
+   "found": "2026-12-28T05:23:39+00:00",
+   "matched": "hiring a video editor",
+   "author": "Bisade"
+  },
   {
    "link": "https://www.reddit.com/r/Algeriawork/comments/1yv39ql/",
    "platform": "Reddit",
@@ -7173,18 +7185,6 @@
    "found": "2026-10-29T21:39:03+00:00",
    "matched": "need a video editor",
    "author": "Aggravating-Stop2932"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xhwww0/hiring_youtube_video_editor_for_cozy_gaming/",
-   "platform": "Reddit",
-   "title": "\u2060[HIRING] YouTube Video Editor for Cozy Gaming & Playthroughs (Palia / Warrior Cats)",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-28T18:52:19+00:00",
-   "snippet": "[HIRING] Paid Video editor for Long-Form Cozy Gaming Content Hey everyone! I\u2019m looking to partner with a reliable video editor for long-form YouTube playthroughs and first-impression reviews on a recurring basis (gbrobaby). I handle my own short-form content, so this post is strictly for 5\u201310 minute...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "graciearcher5"
   }
  ]
 }
