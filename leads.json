@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:31:34+00:00",
+ "updated": "2026-12-29T07:56:36+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -12,14 +12,26 @@
   "f5bot": {
    "configured": true,
    "emails": 2,
-   "posts": 9,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 1
+  "duplicates_merged": 0
  },
- "cursor": 86,
+ "cursor": 0,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yw7atm/",
+   "platform": "Reddit",
+   "title": "I\u2019m looking for a video editor",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-29T07:08:10+00:00",
+   "snippet": "",
+   "found": "2026-12-29T07:56:36+00:00",
+   "matched": "looking for a video editor",
+   "author": "Ashamed_Conflict5358"
+  },
   {
    "link": "https://www.reddit.com/r/YouTubeEditorsForHire/comments/1yvu0n9/",
    "platform": "Reddit",
@@ -7165,18 +7177,6 @@
    "found": "2026-10-29T21:39:03+00:00",
    "matched": "need a video editor",
    "author": "classictrader2"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xi5guz/need_shorts_editor_2040video_1220_videosmonth/",
-   "platform": "Reddit",
-   "title": "Need Shorts Editor | $20-40/Video | 12-20 Videos/Month",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-29T00:28:22+00:00",
-   "snippet": "About the Job I'm looking for a video editor for gaming shorts. You will never have to scrub a VOD, I will be handing you highlights (about 5 minutes per hour of footage) with timestamps and notes describing the highlight or what I want done with it. I will have work for you every single week, and I...",
-   "found": "2026-10-29T02:20:15+00:00",
-   "matched": "looking for a video editor",
-   "author": "BrettMoonTV"
   }
  ]
 }
