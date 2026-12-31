@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:55:29+00:00",
+ "updated": "2026-12-31T07:46:39+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,39 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 2,
+   "emails": 5,
    "posts": 3,
    "error": ""
   },
   "duplicates_merged": 0
  },
- "cursor": 39,
+ "cursor": 46,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yxtyrl/",
+   "platform": "Reddit",
+   "title": "Looking for Video Editing Clients \u2013 Ready to Start Immediately!",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-31T05:42:09+00:00",
+   "snippet": "",
+   "found": "2026-12-31T07:46:39+00:00",
+   "matched": "need a video editor",
+   "author": "Little-Force-6138"
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1yxq9e3/",
+   "platform": "Reddit",
+   "title": "Looking for a Video Editor",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-31T02:39:13+00:00",
+   "snippet": "",
+   "found": "2026-12-31T07:46:39+00:00",
+   "matched": "looking for a video editor",
+   "author": "Bubbly-Button-715"
+  },
   {
    "link": "https://www.reddit.com/r/ContentCreators/comments/1yxcsnj/",
    "platform": "Reddit",
@@ -7151,74 +7175,6 @@
    "found": "2026-10-29T16:44:49+00:00",
    "matched": "need a video editor",
    "author": "Realistic-Cry-1379"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingTips/comments/1xiho18/",
-   "platform": "Reddit",
-   "title": "Anyone wants to hire a video editor/ motion graphic designer",
-   "community": "r/VideoEditingTips",
-   "group": "F5Bot",
-   "posted": "2026-10-29T12:02:11+00:00",
-   "snippet": "",
-   "found": "2026-10-29T16:44:49+00:00",
-   "matched": "need a video editor",
-   "author": "Muntanga_Arts",
-   "also": [
-    {
-     "community": "r/videoeditingindia",
-     "link": "https://www.reddit.com/r/videoeditingindia/comments/1xil9hi/"
-    },
-    {
-     "community": "r/VideoEditingJobs",
-     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1xil9z9/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1xifqxv/any_youtubers_looking_for_a_video_editor/",
-   "platform": "Reddit",
-   "title": "Any YouTubers looking for a video editor?",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-29T10:00:36+00:00",
-   "snippet": "Hi everyone! I\u2019m a video editor looking to work with YouTubers who want help with their videos, whether you\u2019re just starting out or growing your channel. Thought I\u2019d post here to see if anyone\u2019s interested :) I\u2019m open to working with your budget! (No free work or \u201ccommission\u201d) Services: YouTube & St...",
-   "found": "2026-10-29T21:39:03+00:00",
-   "matched": "need a video editor",
-   "author": "No-Relationship-78",
-   "also": [
-    {
-     "community": "r/NewTubers",
-     "link": "https://www.reddit.com/r/NewTubers/comments/1xifrd2/any_youtubers_looking_for_a_video_editor/"
-    },
-    {
-     "community": "r/SmallYoutubers",
-     "link": "https://www.reddit.com/r/SmallYoutubers/comments/1xifs0b/any_youtubers_looking_for_a_video_editor/"
-    },
-    {
-     "community": "r/CreatorServices",
-     "link": "https://www.reddit.com/r/CreatorServices/comments/1xl354g/any_youtubers_looking_for_a_video_editor/"
-    },
-    {
-     "community": "r/SmallYoutubers",
-     "link": "https://www.reddit.com/r/SmallYoutubers/comments/1xl33kw/any_youtubers_looking_for_a_video_editor/"
-    },
-    {
-     "community": "r/NewTubers",
-     "link": "https://www.reddit.com/r/NewTubers/comments/1xl34s6/any_youtubers_looking_for_a_video_editor/"
-    },
-    {
-     "community": "r/NewTubers",
-     "link": "https://www.reddit.com/r/NewTubers/comments/1xscuac/"
-    },
-    {
-     "community": "r/SmallYTChannel",
-     "link": "https://www.reddit.com/r/SmallYTChannel/comments/1xscv87/"
-    },
-    {
-     "community": "r/SmallYoutubers",
-     "link": "https://www.reddit.com/r/SmallYoutubers/comments/1xscwbg/"
-    }
-   ]
   }
  ]
 }
