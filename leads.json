@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-30T19:12:01+00:00",
+ "updated": "2026-12-31T00:55:29+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 6,
+  "searches_failed": 7,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 6
+   "HTTP Error 404: Not Found": 7
   },
   "f5bot": {
    "configured": true,
-   "emails": 3,
-   "posts": 14,
+   "emails": 2,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 9
+  "duplicates_merged": 0
  },
- "cursor": 32,
+ "cursor": 39,
  "stuck": 0,
  "leads": [
   {
@@ -961,24 +961,6 @@
    "author": "im_editor_samid"
   },
   {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1ynxk18/",
-   "platform": "Reddit",
-   "title": "Looking for content creators who need a video editor | Open to working together",
-   "community": "r/HireAnEditor",
-   "group": "F5Bot",
-   "posted": "2026-12-18T17:03:24+00:00",
-   "snippet": "",
-   "found": "2026-12-18T20:58:47+00:00",
-   "matched": "need a video editor",
-   "author": "Editorash_17",
-   "also": [
-    {
-     "community": "r/YouTubeEditorForHire",
-     "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1yodf7j/"
-    }
-   ]
-  },
-  {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1ynz7sd/",
    "platform": "Reddit",
    "title": "Looking for people who need a video editor!",
@@ -1001,6 +983,24 @@
     {
      "community": "r/HireAnEditor",
      "link": "https://www.reddit.com/r/HireAnEditor/comments/1ynzblc/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/HireAnEditor/comments/1ynxk18/",
+   "platform": "Reddit",
+   "title": "Looking for content creators who need a video editor | Open to working together",
+   "community": "r/HireAnEditor",
+   "group": "F5Bot",
+   "posted": "2026-12-18T17:03:24+00:00",
+   "snippet": "",
+   "found": "2026-12-18T20:58:47+00:00",
+   "matched": "need a video editor",
+   "author": "Editorash_17",
+   "also": [
+    {
+     "community": "r/YouTubeEditorForHire",
+     "link": "https://www.reddit.com/r/YouTubeEditorForHire/comments/1yodf7j/"
     }
    ]
   },
