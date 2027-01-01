@@ -1,25 +1,55 @@
 {
- "updated": "2026-12-31T22:30:24+00:00",
+ "updated": "2027-01-01T03:36:13+00:00",
  "stats": {
   "searches_ok": 0,
-  "searches_failed": 7,
+  "searches_failed": 6,
   "rate_limited": true,
   "out_of_time": false,
   "queue_size": 93,
   "errors": {
-   "HTTP Error 404: Not Found": 7
+   "HTTP Error 404: Not Found": 6
   },
   "f5bot": {
    "configured": true,
-   "emails": 0,
-   "posts": 0,
+   "emails": 2,
+   "posts": 3,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 1
  },
- "cursor": 59,
+ "cursor": 65,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/Skate4/comments/1yyipzp/",
+   "platform": "Reddit",
+   "title": "Need a video editor for my skate team",
+   "community": "r/Skate4",
+   "group": "F5Bot",
+   "posted": "2027-01-01T03:12:08+00:00",
+   "snippet": "",
+   "found": "2027-01-01T03:36:13+00:00",
+   "matched": "need a video editor",
+   "author": "Strange_Highlight137",
+   "also": [
+    {
+     "community": "r/VideoEditingRequests",
+     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1yyiwi7/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/classifiedsph/comments/1yyk3io/",
+   "platform": "Reddit",
+   "title": "Looking for a Travel Video Editor. Price Negotiable",
+   "community": "r/classifiedsph",
+   "group": "F5Bot",
+   "posted": "2027-01-01T03:12:08+00:00",
+   "snippet": "",
+   "found": "2027-01-01T03:36:13+00:00",
+   "matched": "need a video editor",
+   "author": "shesforgetful"
+  },
   {
    "link": "https://www.reddit.com/r/HireAnEditor/comments/1yy1zy9/",
    "platform": "Reddit",
@@ -7151,30 +7181,6 @@
      "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xik4hx/hiring_creative_video_editor_for_storytelling/"
     }
    ]
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xiiu5l/looking_for_a_beginner_video_editor_for_my_hanoi/",
-   "platform": "Reddit",
-   "title": "Looking for a beginner video editor for my Hanoi & Sapa travel vlog!",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-29T12:39:00+00:00",
-   "snippet": "Looking for a beginner video editor for my Hanoi & Sapa travel vlog! I\u2019m a small Singapore-based content creator looking to make an entertaining English-language YouTube travel vlog from my Vietnam trip. Project details: \u25cf Footage from 5 days of travelling \u25cf Target video length: 8\u201312 minutes \u25cf Style...",
-   "found": "2026-10-29T21:39:03+00:00",
-   "matched": "need a video editor",
-   "author": "HANSPICYMAN"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xiidxj/i_need_a_gaming_video_editor/",
-   "platform": "Reddit",
-   "title": "I need a gaming video editor",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-29T12:18:05+00:00",
-   "snippet": "\ud83d\udce2 NOTICE FOR A GAMING VIDEO EDITOR Hello, I am looking for a skilled gaming video editor who can edit gaming clips with smooth transitions, amazing effects, beat sync, and professional quality. If you are interested in editing gaming videos, please contact me. BGMI and other gaming editors are welco...",
-   "found": "2026-10-29T21:39:03+00:00",
-   "matched": "need a video editor",
-   "author": "PalpitationRemote398"
   }
  ]
 }
