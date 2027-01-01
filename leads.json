@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:18:54+00:00",
+ "updated": "2027-01-01T20:42:25+00:00",
  "stats": {
   "searches_ok": 0,
   "searches_failed": 7,
@@ -11,15 +11,103 @@
   },
   "f5bot": {
    "configured": true,
-   "emails": 1,
-   "posts": 1,
+   "emails": 5,
+   "posts": 13,
    "error": ""
   },
-  "duplicates_merged": 0
+  "duplicates_merged": 3
  },
- "cursor": 72,
+ "cursor": 79,
  "stuck": 0,
  "leads": [
+  {
+   "link": "https://www.reddit.com/r/hiringpakistan/comments/1yz1tzr/",
+   "platform": "Reddit",
+   "title": "[HIRING] Looking for a Video Editor",
+   "community": "r/hiringpakistan",
+   "group": "F5Bot",
+   "posted": "2027-01-01T20:02:08+00:00",
+   "snippet": "",
+   "found": "2027-01-01T20:42:25+00:00",
+   "matched": "need a video editor",
+   "author": "Original_System_631"
+  },
+  {
+   "link": "https://www.reddit.com/r/FreelanceIndia/comments/1yz0fgy/",
+   "platform": "Reddit",
+   "title": "Need a video editor to edit my school reels.",
+   "community": "r/FreelanceIndia",
+   "group": "F5Bot",
+   "posted": "2027-01-01T20:02:08+00:00",
+   "snippet": "",
+   "found": "2027-01-01T20:42:25+00:00",
+   "matched": "need a video editor",
+   "author": "kanhiyayest"
+  },
+  {
+   "link": "https://www.reddit.com/r/TheBrandCircle/comments/1yyx9sp/",
+   "platform": "Reddit",
+   "title": "Hiring a video editor for our STARTUP.",
+   "community": "r/TheBrandCircle",
+   "group": "F5Bot",
+   "posted": "2027-01-01T17:50:10+00:00",
+   "snippet": "",
+   "found": "2027-01-01T20:42:25+00:00",
+   "matched": "hiring a video editor",
+   "author": "Common_Chef1140",
+   "also": [
+    {
+     "community": "r/VideoEditingJobs",
+     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yyxasi/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/VideoEditors/comments/1yyu742/",
+   "platform": "Reddit",
+   "title": "Hiring Video Editors",
+   "community": "r/VideoEditors",
+   "group": "F5Bot",
+   "posted": "2027-01-01T15:18:12+00:00",
+   "snippet": "",
+   "found": "2027-01-01T20:42:25+00:00",
+   "matched": "looking for a video editor",
+   "author": "Primary_Notice_3510"
+  },
+  {
+   "link": "https://www.reddit.com/r/freelance/comments/1yyrvwh/",
+   "platform": "Reddit",
+   "title": "\ud83c\udfac Looking for a Video Editor \u2013",
+   "community": "r/freelance",
+   "group": "F5Bot",
+   "posted": "2027-01-01T12:59:13+00:00",
+   "snippet": "",
+   "found": "2027-01-01T20:42:25+00:00",
+   "matched": "looking for a video editor",
+   "author": "ExerciseKitchen8339",
+   "also": [
+    {
+     "community": "r/VideoEditingJobs",
+     "link": "https://www.reddit.com/r/VideoEditingJobs/comments/1yys2wq/"
+    },
+    {
+     "community": "r/VideoEditingRequests",
+     "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1yys4pk/"
+    }
+   ]
+  },
+  {
+   "link": "https://www.reddit.com/r/naijaremote/comments/1yytd2s/",
+   "platform": "Reddit",
+   "title": "LOOKING FOR A VIDEO EDITOR & CONTENT STRATEGIST? LET'S MAKE YOUR BRAND STAND OUT",
+   "community": "r/naijaremote",
+   "group": "F5Bot",
+   "posted": "2027-01-01T12:59:13+00:00",
+   "snippet": "",
+   "found": "2027-01-01T20:42:25+00:00",
+   "matched": "looking for a video editor",
+   "author": "Endless505050"
+  },
   {
    "link": "https://www.reddit.com/r/Skate4/comments/1yyipzp/",
    "platform": "Reddit",
@@ -7101,84 +7189,6 @@
     {
      "community": "r/CreatorServices",
      "link": "https://www.reddit.com/r/CreatorServices/comments/1xjo1av/anyone_needs_a_website_or_video_editor/"
-    }
-   ]
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditingRequests/comments/1xiq0yj/need_1_video_editor_for_editting_one_of_my_reel/",
-   "platform": "Reddit",
-   "title": "Need 1 video editor for editting one of my reel",
-   "community": "r/VideoEditingRequests",
-   "group": "Hire communities",
-   "posted": "2026-10-29T17:14:21+00:00",
-   "snippet": "And also willing to take any advice on submitted by /u/Pale-Sugar-1330 [link] [comments]",
-   "found": "2026-10-29T21:39:03+00:00",
-   "matched": "need a video editor",
-   "author": "Pale-Sugar-1330"
-  },
-  {
-   "link": "https://www.reddit.com/r/NewTubers/comments/1xipte9/looking_for_an_editor_for_my_channel/",
-   "platform": "Reddit",
-   "title": "looking for an editor for my channel",
-   "community": "r/NewTubers",
-   "group": "Creators",
-   "posted": "2026-10-29T17:06:49+00:00",
-   "snippet": "so im looking for an editor for my channel, i cant really pay, so maybe if you want to expand your portfolio or get experience then DM me. submitted by /u/RequirementOnly7148 [link] [comments]",
-   "found": "2026-10-31T13:26:32+00:00",
-   "matched": "paying video editor",
-   "author": "RequirementOnly7148"
-  },
-  {
-   "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xipqpw/looking_for_a_gta_6_shorts_editor/",
-   "platform": "Reddit",
-   "title": "Looking for a GTA 6 Shorts Editor",
-   "community": "r/FindVideoEditors",
-   "group": "Hire communities",
-   "posted": "2026-10-29T17:04:08+00:00",
-   "snippet": "submitted by /u/Admirable_Sun_3287 [link] [comments]",
-   "found": "2026-11-01T01:58:29+00:00",
-   "matched": "looking for a video editor",
-   "author": "Admirable_Sun_3287"
-  },
-  {
-   "link": "https://www.reddit.com/r/VideoEditors_forhire/comments/1ximf43/",
-   "platform": "Reddit",
-   "title": "[Hiring] looking for a video editor",
-   "community": "r/VideoEditors_forhire",
-   "group": "F5Bot",
-   "posted": "2026-10-29T16:20:13+00:00",
-   "snippet": "",
-   "found": "2026-10-29T16:44:49+00:00",
-   "matched": "hire a video editor",
-   "author": "bamboozleddd3"
-  },
-  {
-   "link": "https://www.reddit.com/r/CreatorServices/comments/1ximrkt/hiring_looking_for_experienced_tiktokig_reels/",
-   "platform": "Reddit",
-   "title": "[Hiring] Looking for Experienced TikTok/IG Reels Editor & Social Manager for Rock Band Budget: Starting at $20/hour or $25/video (Negotiable based on experience) Location: Remote",
-   "community": "r/CreatorServices",
-   "group": "Hire communities",
-   "posted": "2026-10-29T15:15:31+00:00",
-   "snippet": "Hey everyone, I am looking for an experienced short-form content creator and social media manager to help grow the TikTok and Instagram channels for my band. Our goal is to build an engaged following, maintain a daily posting schedule, and implement smart funnels that successfully convert viewers in...",
-   "found": "2026-10-29T21:39:03+00:00",
-   "matched": "need a video editor",
-   "author": "MetalStarman"
-  },
-  {
-   "link": "https://www.reddit.com/r/HireAnEditor/comments/1xijwda/hiring_creative_video_editor_for_storytelling/",
-   "platform": "Reddit",
-   "title": "[HIRING] Creative Video Editor for Storytelling Reels | India | Long-Term Collaboration",
-   "community": "r/HireAnEditor",
-   "group": "Hire communities",
-   "posted": "2026-10-29T13:24:55+00:00",
-   "snippet": "Hey everyone! I am currently travelling across India for a year, documenting interesting people, places, conversations and experiences through short-form storytelling videos. I am looking for a creative and reliable video editor for ongoing Instagram Reels and YouTube Shorts. About the Content Story...",
-   "found": "2026-10-29T21:39:03+00:00",
-   "matched": "need a video editor",
-   "author": "Key-Historian9611",
-   "also": [
-    {
-     "community": "r/FindVideoEditors",
-     "link": "https://www.reddit.com/r/FindVideoEditors/comments/1xik4hx/hiring_creative_video_editor_for_storytelling/"
     }
    ]
   }
